@@ -1,11 +1,11 @@
 {
- "version": "1.27.0",
+ "version": "1.28.0",
  "date": "2026-12-24",
  "notes": [
-  "Nuevo estilo Clic, con su propia vista de inicio: fichas que se despliegan y dos broches que encajan en lo que eliges",
-  "Claro, oscuro o según la hora, con seis parejas de colores",
-  "Actívalo en Ajustes, Apariencia"
+  "Nuevo estilo Monolito: un bloque negro con luz dentro, rediseñado pantalla a pantalla",
+  "Incluye inicio, perfiles, ficha, carga, multitarea, biblioteca, colecciones y teclado",
+  "Siete colores de luz. Actívalo en Ajustes, Apariencia"
  ],
- "size": 13842180,
- "file": "versiones/HELIX_1.27.0_portable.zip"
+ "size": 13989648,
+ "file": "versiones/HELIX_1.28.0_portable.zip"
 }
