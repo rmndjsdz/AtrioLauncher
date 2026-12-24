@@ -1,11 +1,11 @@
 {
- "version": "1.28.0",
+ "version": "1.29.0",
  "date": "2026-12-24",
  "notes": [
-  "Nuevo estilo Monolito: un bloque negro con luz dentro, rediseñado pantalla a pantalla",
-  "Incluye inicio, perfiles, ficha, carga, multitarea, biblioteca, colecciones y teclado",
-  "Siete colores de luz. Actívalo en Ajustes, Apariencia"
+  "Nuevo estilo Aura: un velo de luz vivo detrás de todo, rediseñado pantalla a pantalla",
+  "Vista de inicio propia, con acciones del juego y colecciones, y una vitrina de logros por rareza",
+  "Seis colores de velo. Actívalo en Ajustes, Apariencia"
  ],
- "size": 13989648,
- "file": "versiones/HELIX_1.28.0_portable.zip"
+ "size": 14042621,
+ "file": "versiones/HELIX_1.29.0_portable.zip"
 }
