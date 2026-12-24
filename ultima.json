@@ -1,11 +1,12 @@
 {
- "version": "1.29.0",
+ "version": "1.30.0",
  "date": "2026-12-24",
  "notes": [
-  "Nuevo estilo Aura: un velo de luz vivo detrás de todo, rediseñado pantalla a pantalla",
-  "Vista de inicio propia, con acciones del juego y colecciones, y una vitrina de logros por rareza",
-  "Seis colores de velo. Actívalo en Ajustes, Apariencia"
+  "Tus partidas de Eden, RPCS3, Dolphin y juegos de PC, sincronizadas en la nube",
+  "Sigue en otro equipo donde lo dejaste: se traen antes de jugar y se suben al cerrar",
+  "Si juegas en dos equipos a la vez, eliges con cuál sigues. Se guardan diez versiones de cada partida",
+  "Actívalo en Ajustes, Partidas, con Dropbox o con una carpeta de OneDrive o Google Drive"
  ],
- "size": 14042621,
- "file": "versiones/HELIX_1.29.0_portable.zip"
+ "size": 14479119,
+ "file": "versiones/HELIX_1.30.0_portable.zip"
 }
