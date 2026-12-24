@@ -4,7 +4,7 @@ Aquí se publican las versiones de **HELIX**, un lanzador de juegos tipo consola
 
 ## Instalar
 
-1. Descarga `HELIX_x.y.z_portable.zip` de la [última versión](https://github.com/rmndjsdz/AtrioLauncher/releases/latest).
+1. Descarga el zip que hay en la carpeta [versiones](https://github.com/rmndjsdz/AtrioLauncher/tree/main/versiones).
 2. Descomprímelo en una carpeta tuya, por ejemplo en Documentos. No uses Archivos de programa: HELIX no podría actualizarse.
 3. Abre `helix.exe`.
 

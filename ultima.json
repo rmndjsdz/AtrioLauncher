@@ -1,0 +1,10 @@
+{
+ "version": "1.25.2",
+ "date": "2026-12-24",
+ "notes": [
+  "HELIX recibe cada versión nueva en cuanto se publica",
+  "Al abrir y cada seis horas mira si hay algo nuevo"
+ ],
+ "size": 13728536,
+ "file": "versiones/HELIX_1.25.2_portable.zip"
+}
