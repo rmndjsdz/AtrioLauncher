@@ -1,12 +1,11 @@
 {
- "version": "1.26.1",
+ "version": "1.27.0",
  "date": "2026-12-24",
  "notes": [
-  "Arreglado: al aceptar una actualización ya no dice que no hay ninguna preparada",
-  "El inicio y las colecciones enseñan solo los juegos instalados",
-  "En la Biblioteca, un botón muestra los que faltan por instalar",
-  "Se cambia en Ajustes, Apariencia: «Solo juegos instalados»"
+  "Nuevo estilo Clic, con su propia vista de inicio: fichas que se despliegan y dos broches que encajan en lo que eliges",
+  "Claro, oscuro o según la hora, con seis parejas de colores",
+  "Actívalo en Ajustes, Apariencia"
  ],
- "size": 13744703,
- "file": "versiones/HELIX_1.26.1_portable.zip"
+ "size": 13842180,
+ "file": "versiones/HELIX_1.27.0_portable.zip"
 }
