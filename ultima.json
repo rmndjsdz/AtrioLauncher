@@ -1,10 +1,11 @@
 {
- "version": "1.25.2",
+ "version": "1.26.0",
  "date": "2026-12-24",
  "notes": [
-  "HELIX recibe cada versión nueva en cuanto se publica",
-  "Al abrir y cada seis horas mira si hay algo nuevo"
+  "El inicio y las colecciones enseñan solo los juegos instalados",
+  "En la Biblioteca, un botón muestra los que faltan por instalar",
+  "Se cambia en Ajustes, Apariencia: «Solo juegos instalados»"
  ],
- "size": 13728536,
- "file": "versiones/HELIX_1.25.2_portable.zip"
+ "size": 13736009,
+ "file": "versiones/HELIX_1.26.0_portable.zip"
 }
