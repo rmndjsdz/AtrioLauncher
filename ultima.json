@@ -1,11 +1,11 @@
 {
- "version": "1.38.0",
+ "version": "1.38.1",
  "date": "2026-12-25",
  "notes": [
-  "La ficha de cada juego de la Tienda compara su precio con Green Man Gaming, Fanatical, Nuuvem, Instant Gaming y Eneba, y te dice si compensa",
-  "Cualquiera de ellas se abre dentro de HELIX, y puedes activar la clave en Steam sin salir",
-  "Juegos similares al final de cada ficha, y los parecidos que están rebajados ahora"
+  "Nuuvem enseña su precio en tu país, sin claves ni pasos previos",
+  "Instant Gaming y Eneba salen de la comparación: no dejan leer sus precios",
+  "Al mirar otra tienda desde HELIX se reconocen los precios escritos en trozos, que antes se perdían"
  ],
- "size": 15785275,
- "file": "versiones/HELIX_1.38.0_portable.zip"
+ "size": 15803924,
+ "file": "versiones/HELIX_1.38.1_portable.zip"
 }
