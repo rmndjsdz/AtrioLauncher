@@ -1,10 +1,12 @@
 {
- "version": "1.35.3",
+ "version": "1.36.0",
  "date": "2026-12-25",
  "notes": [
-  "Ciberpunk: el arco eléctrico recorre lo elegido en todas las vistas del inicio",
-  "Mosaico: fuera el plano en pequeño de la esquina; la página se lee junto a LT y RT"
+  "Tráileres también en los juegos emulados y de otras tiendas, desde su ficha de IGDB",
+  "Se ven en la ficha, en Vídeos y capturas y solos en la vista Horizonte",
+  "Puedes poner el tuyo con un enlace de YouTube: ficha del juego, Más opciones",
+  "Necesita la clave de IGDB en Ajustes, Conexiones"
  ],
- "size": 15277411,
- "file": "versiones/HELIX_1.35.3_portable.zip"
+ "size": 15278974,
+ "file": "versiones/HELIX_1.36.0_portable.zip"
 }
