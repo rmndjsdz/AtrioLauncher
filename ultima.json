@@ -1,10 +1,12 @@
 {
- "version": "1.36.1",
+ "version": "1.37.0",
  "date": "2026-12-25",
  "notes": [
-  "Los tráileres empiezan ya en 1080p, los de YouTube y los de Steam",
-  "Se elige en Ajustes, Apariencia, Calidad de los tráileres: hasta 4K"
+  "Nueva pestaña Tienda: ofertas, más comprados, novedades y recomendados de Steam, en la moneda de tu país",
+  "Ficha de cada juego con tráiler, notas, duración y su precio mínimo histórico, para saber si la oferta merece la pena",
+  "Tu lista de deseos de Steam, con aviso cuando algo baja de precio",
+  "Comprar desde aquí: el juego va a tu carrito y, al pagar, aparece en tu biblioteca listo para instalar"
  ],
- "size": 15301728,
- "file": "versiones/HELIX_1.36.1_portable.zip"
+ "size": 15653950,
+ "file": "versiones/HELIX_1.37.0_portable.zip"
 }
