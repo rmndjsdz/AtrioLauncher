@@ -1,12 +1,11 @@
 {
- "version": "1.37.0",
+ "version": "1.38.0",
  "date": "2026-12-25",
  "notes": [
-  "Nueva pestaña Tienda: ofertas, más comprados, novedades y recomendados de Steam, en la moneda de tu país",
-  "Ficha de cada juego con tráiler, notas, duración y su precio mínimo histórico, para saber si la oferta merece la pena",
-  "Tu lista de deseos de Steam, con aviso cuando algo baja de precio",
-  "Comprar desde aquí: el juego va a tu carrito y, al pagar, aparece en tu biblioteca listo para instalar"
+  "La ficha de cada juego de la Tienda compara su precio con Green Man Gaming, Fanatical, Nuuvem, Instant Gaming y Eneba, y te dice si compensa",
+  "Cualquiera de ellas se abre dentro de HELIX, y puedes activar la clave en Steam sin salir",
+  "Juegos similares al final de cada ficha, y los parecidos que están rebajados ahora"
  ],
- "size": 15653950,
- "file": "versiones/HELIX_1.37.0_portable.zip"
+ "size": 15785275,
+ "file": "versiones/HELIX_1.38.0_portable.zip"
 }
