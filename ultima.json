@@ -1,10 +1,11 @@
 {
- "version": "1.40.1",
+ "version": "1.41.0",
  "date": "2026-12-25",
  "notes": [
-  "Epic, Green Man Gaming y Fanatical con el precio de tu país, leído en su propia ficha en segundo plano",
-  "El mínimo histórico de Estados Unidos ya no se compara con tu precio"
+  "Los precios de otras tiendas salen casi al instante, todas a la vez",
+  "Epic ya no depende de la pregunta de edad y usa tu sesion de Epic en HELIX",
+  "Fanatical y Green Man Gaming esperan a saber tu pais antes de dar el precio"
  ],
- "size": 15866226,
- "file": "versiones/HELIX_1.40.1_portable.zip"
+ "size": 15878154,
+ "file": "versiones/HELIX_1.41.0_portable.zip"
 }
