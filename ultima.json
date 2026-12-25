@@ -1,11 +1,11 @@
 {
- "version": "1.42.1",
+ "version": "1.43.0",
  "date": "2026-12-25",
  "notes": [
-  "Mas fluidez en todos los estilos, sobre todo en Cosmos",
-  "El fondo descansa cuando no se ve y se adapta a lo que aguanta el equipo",
-  "El lector de precios ya no gasta despues de leer"
+  "YouTube con interfaz de television propia, sin VacuumTube: se anade desde Multimedia",
+  "Calidad, subtitulos, velocidad y mas videos con el mando",
+  "Sigue sonando con otra aplicacion delante"
  ],
- "size": 15977620,
- "file": "versiones/HELIX_1.42.1_portable.zip"
+ "size": 15978914,
+ "file": "versiones/HELIX_1.43.0_portable.zip"
 }
