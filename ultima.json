@@ -1,12 +1,13 @@
 {
- "version": "1.30.0",
+ "version": "1.31.0",
  "date": "2026-12-24",
  "notes": [
-  "Tus partidas de Eden, RPCS3, Dolphin y juegos de PC, sincronizadas en la nube",
-  "Sigue en otro equipo donde lo dejaste: se traen antes de jugar y se suben al cerrar",
-  "Si juegas en dos equipos a la vez, eliges con cuál sigues. Se guardan diez versiones de cada partida",
-  "Actívalo en Ajustes, Partidas, con Dropbox o con una carpeta de OneDrive o Google Drive"
+  "Nuevo estilo Claroscuro: un salón de pintura de 1900 a la luz de una vela, con su propia vista de inicio",
+  "El arte de cada juego se repinta al óleo y cambia a brochazos al pasar de uno a otro",
+  "Retratos ovalados, biblioteca en penumbra, colecciones en polípticos y un teclado de máquina de escribir",
+  "La pantalla de carga es un cuadro que se pinta con la carga real",
+  "Actívalo en Ajustes, Apariencia. Los demás estilos siguen igual"
  ],
- "size": 14479119,
- "file": "versiones/HELIX_1.30.0_portable.zip"
+ "size": 14854668,
+ "file": "versiones/HELIX_1.31.0_portable.zip"
 }
