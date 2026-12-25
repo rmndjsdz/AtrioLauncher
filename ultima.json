@@ -1,13 +1,10 @@
 {
- "version": "1.35.0",
+ "version": "1.35.1",
  "date": "2026-12-24",
  "notes": [
-  "Estilo y vista Parrilla: una noche de carrera, con circuito vivo, torre de tiempos y sectores de colores",
-  "Al abrir un juego, un semáforo de cinco luces cuenta la carga real",
-  "Cada perfil es un coche en su cajón de salida, y la biblioteca, una parrilla",
-  "Sonidos propios: cambio de marcha, radio y motor",
-  "Está en Ajustes, Apariencia. Ajustes se abre con el botón Menú"
+  "Corregido: al cambiar de estilo o de vista, Ajustes ya no pierde el foco",
+  "El arreglo vale para cualquier ventana abierta"
  ],
- "size": 15250518,
- "file": "versiones/HELIX_1.35.0_portable.zip"
+ "size": 15249600,
+ "file": "versiones/HELIX_1.35.1_portable.zip"
 }
