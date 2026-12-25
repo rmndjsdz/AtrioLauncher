@@ -1,11 +1,10 @@
 {
- "version": "1.41.0",
+ "version": "1.42.0",
  "date": "2026-12-25",
  "notes": [
-  "Los precios de otras tiendas salen casi al instante, todas a la vez",
-  "Epic ya no depende de la pregunta de edad y usa tu sesion de Epic en HELIX",
-  "Fanatical y Green Man Gaming esperan a saber tu pais antes de dar el precio"
+  "En la ficha de la Tienda, los demas juegos de la saga, del estudio y de la editora, con sus ofertas",
+  "Cada lista se abre entera y se puede dejar solo lo rebajado"
  ],
- "size": 15878154,
- "file": "versiones/HELIX_1.41.0_portable.zip"
+ "size": 15971243,
+ "file": "versiones/HELIX_1.42.0_portable.zip"
 }
