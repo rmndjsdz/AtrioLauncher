@@ -1,11 +1,11 @@
 {
- "version": "1.45.0",
+ "version": "1.46.0",
  "date": "2026-12-25",
  "notes": [
-  "Los juegos de Xbox y Microsoft Store instalados entran en la biblioteca",
-  "Con caratula, ficha, overlay y tiempo jugado",
-  "Si HELIX es tu shell, abre el escritorio por debajo cuando el juego lo necesita"
+  "Juegos de Xbox sin instalar en la Biblioteca, con una clave gratuita de OpenXBL",
+  "Instalar abre su ficha en Microsoft Store",
+  "Logros de Xbox"
  ],
- "size": 16051567,
- "file": "versiones/HELIX_1.45.0_portable.zip"
+ "size": 16060611,
+ "file": "versiones/HELIX_1.46.0_portable.zip"
 }
