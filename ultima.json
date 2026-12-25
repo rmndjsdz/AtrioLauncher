@@ -1,12 +1,12 @@
 {
- "version": "1.39.0",
+ "version": "1.40.0",
  "date": "2026-12-25",
  "notes": [
-  "Epic Games Store y GOG entran en la comparación, con el precio de tu país y sin claves",
-  "Si Epic está regalando un juego, la ficha lo dice arriba",
-  "Se avisa de lo que se juega en Epic o en GOG y no pasa a tu biblioteca de Steam",
-  "Nuuvem se enseña directamente en dólares"
+  "La entrada tiene de fondo un mosaico vivo con tus juegos más recientes",
+  "La luz del fondo toma el color del perfil que señalas",
+  "En Ajustes, Conexiones, se pone en todos los estilos o se quita",
+  "Epic: el precio de tu país, no el de Estados Unidos"
  ],
- "size": 15794966,
- "file": "versiones/HELIX_1.39.0_portable.zip"
+ "size": 15778407,
+ "file": "versiones/HELIX_1.40.0_portable.zip"
 }
