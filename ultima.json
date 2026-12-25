@@ -1,13 +1,12 @@
 {
- "version": "1.32.0",
+ "version": "1.33.0",
  "date": "2026-12-24",
  "notes": [
-  "Capturas de pantalla propias, que funcionan sin el Explorador ni Recortes",
-  "HELIX aprende el botón de captura de tu mando: Ajustes, En partida",
-  "Con cualquier mando: mantén Vista y pulsa RB. También desde el overlay y el menú",
-  "Galería para verlas, copiarlas o enviarlas a tu nube",
-  "La guía de Dropbox explica mejor la dirección de vuelta"
+  "Vista Diagonal: franjas inclinadas que se abren en acordeón. Ajustes, Apariencia, Vista del inicio",
+  "Ajustes ya no es una pestaña: se abre desde el botón Menú, como una ventana",
+  "Historial de partidas: cada subida y bajada, con juego, equipo y hora",
+  "Las partidas de Switch salen con su nombre, no con un código"
  ],
- "size": 15000985,
- "file": "versiones/HELIX_1.32.0_portable.zip"
+ "size": 15037850,
+ "file": "versiones/HELIX_1.33.0_portable.zip"
 }
