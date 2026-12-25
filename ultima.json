@@ -1,10 +1,10 @@
 {
- "version": "1.35.2",
- "date": "2026-12-24",
+ "version": "1.35.3",
+ "date": "2026-12-25",
  "notes": [
-  "Las partidas de Switch muestran su carátula aunque el juego no esté en tu biblioteca",
-  "HELIX reconoce por el nombre los juegos de Switch cuyo archivo no lleva identificador"
+  "Ciberpunk: el arco eléctrico recorre lo elegido en todas las vistas del inicio",
+  "Mosaico: fuera el plano en pequeño de la esquina; la página se lee junto a LT y RT"
  ],
- "size": 15278014,
- "file": "versiones/HELIX_1.35.2_portable.zip"
+ "size": 15277411,
+ "file": "versiones/HELIX_1.35.3_portable.zip"
 }
