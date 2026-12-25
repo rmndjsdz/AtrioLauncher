@@ -1,11 +1,11 @@
 {
- "version": "1.43.0",
+ "version": "1.44.0",
  "date": "2026-12-25",
  "notes": [
-  "YouTube con interfaz de television propia, sin VacuumTube: se anade desde Multimedia",
-  "Calidad, subtitulos, velocidad y mas videos con el mando",
-  "Sigue sonando con otra aplicacion delante"
+  "Cambiar al escritorio de Windows y volver, como en la Steam Deck",
+  "Solo para la sesion abierta: al iniciar sesion otra vez, entras en HELIX",
+  "Tu configuracion de Windows queda como estaba"
  ],
- "size": 15978914,
- "file": "versiones/HELIX_1.43.0_portable.zip"
+ "size": 15993675,
+ "file": "versiones/HELIX_1.44.0_portable.zip"
 }
