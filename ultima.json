@@ -1,10 +1,11 @@
 {
- "version": "1.42.0",
+ "version": "1.42.1",
  "date": "2026-12-25",
  "notes": [
-  "En la ficha de la Tienda, los demas juegos de la saga, del estudio y de la editora, con sus ofertas",
-  "Cada lista se abre entera y se puede dejar solo lo rebajado"
+  "Mas fluidez en todos los estilos, sobre todo en Cosmos",
+  "El fondo descansa cuando no se ve y se adapta a lo que aguanta el equipo",
+  "El lector de precios ya no gasta despues de leer"
  ],
- "size": 15971243,
- "file": "versiones/HELIX_1.42.0_portable.zip"
+ "size": 15977620,
+ "file": "versiones/HELIX_1.42.1_portable.zip"
 }
