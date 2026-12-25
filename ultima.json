@@ -1,12 +1,13 @@
 {
- "version": "1.33.0",
+ "version": "1.34.0",
  "date": "2026-12-24",
  "notes": [
-  "Vista Diagonal: franjas inclinadas que se abren en acordeón. Ajustes, Apariencia, Vista del inicio",
-  "Ajustes ya no es una pestaña: se abre desde el botón Menú, como una ventana",
-  "Historial de partidas: cada subida y bajada, con juego, equipo y hora",
-  "Las partidas de Switch salen con su nombre, no con un código"
+  "Vista Mosaico: piezas verticales, apaisadas y cuadradas que se recolocan en cada página",
+  "LT y RT pasan de página; con la cruceta, al llegar al borde también",
+  "Cada página tiene una composición distinta y cada juego va en la forma que le sienta",
+  "Está en Ajustes, Apariencia, Vista del inicio",
+  "Corregido el marco que se quedaba encendido en Aplicaciones abiertas"
  ],
- "size": 15037850,
- "file": "versiones/HELIX_1.33.0_portable.zip"
+ "size": 15042111,
+ "file": "versiones/HELIX_1.34.0_portable.zip"
 }
