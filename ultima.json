@@ -1,11 +1,12 @@
 {
- "version": "1.38.1",
+ "version": "1.39.0",
  "date": "2026-12-25",
  "notes": [
-  "Nuuvem enseña su precio en tu país, sin claves ni pasos previos",
-  "Instant Gaming y Eneba salen de la comparación: no dejan leer sus precios",
-  "Al mirar otra tienda desde HELIX se reconocen los precios escritos en trozos, que antes se perdían"
+  "Epic Games Store y GOG entran en la comparación, con el precio de tu país y sin claves",
+  "Si Epic está regalando un juego, la ficha lo dice arriba",
+  "Se avisa de lo que se juega en Epic o en GOG y no pasa a tu biblioteca de Steam",
+  "Nuuvem se enseña directamente en dólares"
  ],
- "size": 15803924,
- "file": "versiones/HELIX_1.38.1_portable.zip"
+ "size": 15794966,
+ "file": "versiones/HELIX_1.39.0_portable.zip"
 }
