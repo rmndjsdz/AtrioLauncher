@@ -1,10 +1,10 @@
 {
- "version": "1.35.1",
+ "version": "1.35.2",
  "date": "2026-12-24",
  "notes": [
-  "Corregido: al cambiar de estilo o de vista, Ajustes ya no pierde el foco",
-  "El arreglo vale para cualquier ventana abierta"
+  "Las partidas de Switch muestran su carátula aunque el juego no esté en tu biblioteca",
+  "HELIX reconoce por el nombre los juegos de Switch cuyo archivo no lleva identificador"
  ],
- "size": 15249600,
- "file": "versiones/HELIX_1.35.1_portable.zip"
+ "size": 15278014,
+ "file": "versiones/HELIX_1.35.2_portable.zip"
 }
