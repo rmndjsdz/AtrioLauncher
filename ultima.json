@@ -1,12 +1,10 @@
 {
- "version": "1.40.0",
+ "version": "1.40.1",
  "date": "2026-12-25",
  "notes": [
-  "La entrada tiene de fondo un mosaico vivo con tus juegos más recientes",
-  "La luz del fondo toma el color del perfil que señalas",
-  "En Ajustes, Conexiones, se pone en todos los estilos o se quita",
-  "Epic: el precio de tu país, no el de Estados Unidos"
+  "Epic, Green Man Gaming y Fanatical con el precio de tu país, leído en su propia ficha en segundo plano",
+  "El mínimo histórico de Estados Unidos ya no se compara con tu precio"
  ],
- "size": 15778407,
- "file": "versiones/HELIX_1.40.0_portable.zip"
+ "size": 15866226,
+ "file": "versiones/HELIX_1.40.1_portable.zip"
 }
