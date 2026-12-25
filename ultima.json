@@ -1,11 +1,11 @@
 {
- "version": "1.44.0",
+ "version": "1.45.0",
  "date": "2026-12-25",
  "notes": [
-  "Cambiar al escritorio de Windows y volver, como en la Steam Deck",
-  "Solo para la sesion abierta: al iniciar sesion otra vez, entras en HELIX",
-  "Tu configuracion de Windows queda como estaba"
+  "Los juegos de Xbox y Microsoft Store instalados entran en la biblioteca",
+  "Con caratula, ficha, overlay y tiempo jugado",
+  "Si HELIX es tu shell, abre el escritorio por debajo cuando el juego lo necesita"
  ],
- "size": 15993675,
- "file": "versiones/HELIX_1.44.0_portable.zip"
+ "size": 16051567,
+ "file": "versiones/HELIX_1.45.0_portable.zip"
 }
