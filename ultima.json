@@ -1,11 +1,14 @@
 {
- "version": "1.47.0",
+ "version": "1.48.0",
  "date": "2026-12-25",
  "notes": [
-  "Las partidas de los recomps se sincronizan: HELIX averigua donde guarda cada uno",
-  "Lee su documentacion, su configuracion y la forma de sus carpetas",
-  "Si no esta seguro, te ensena los sitios posibles"
+  "Cretácico: un estilo y una vista de inicio nuevos.",
+  "- Dinosaurios vivos dentro de seis paisajes: selva, pradera, río, llanura al atardecer, costa y volcán.",
+  "- Cada sección es un lugar con su especie, y cambiar de sección es viajar.",
+  "- En el inicio, cada colección es un estrato y cada juego, un fósil que se vuelve ámbar.",
+  "- Pantalla de carga propia, y también entrada, ficha, biblioteca, colecciones, multitarea, overlay, Ajustes, teclado y sonidos.",
+  "Se elige en Ajustes, Apariencia. Los demás estilos no cambian."
  ],
- "size": 16263929,
- "file": "versiones/HELIX_1.47.0_portable.zip"
+ "size": 24608799,
+ "file": "versiones/HELIX_1.48.0_portable.zip"
 }
