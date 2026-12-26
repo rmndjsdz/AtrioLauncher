@@ -1,14 +1,15 @@
 {
- "version": "1.48.0",
- "date": "2026-12-25",
+ "version": "1.49.0",
+ "date": "2026-12-26",
  "notes": [
-  "Cretácico: un estilo y una vista de inicio nuevos.",
-  "- Dinosaurios vivos dentro de seis paisajes: selva, pradera, río, llanura al atardecer, costa y volcán.",
-  "- Cada sección es un lugar con su especie, y cambiar de sección es viajar.",
-  "- En el inicio, cada colección es un estrato y cada juego, un fósil que se vuelve ámbar.",
-  "- Pantalla de carga propia, y también entrada, ficha, biblioteca, colecciones, multitarea, overlay, Ajustes, teclado y sonidos.",
-  "Se elige en Ajustes, Apariencia. Los demás estilos no cambian."
+  "Cretácico, rehecho.",
+  "- Animales y paisajes renderizados con luz de verdad: piel de escamas, hojarasca, musgo, corteza y roca con volumen.",
+  "- El animal del fondo respira, gira la cabeza y mueve la cola sin perder detalle.",
+  "- Inicio nuevo: el tiranosaurio pisa el cortado de roca que sostiene tu carrusel.",
+  "- Pantalla de carga nueva: de noche, en el bosque, se acerca con cada paso de la carga y ruge al terminar.",
+  "- Sonidos nuevos: grabaciones reales y discretas en lugar de los sintetizados.",
+  "Los demás estilos no cambian."
  ],
- "size": 24608799,
- "file": "versiones/HELIX_1.48.0_portable.zip"
+ "size": 22902756,
+ "file": "versiones/HELIX_1.49.0_portable.zip"
 }
