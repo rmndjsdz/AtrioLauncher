@@ -1,11 +1,11 @@
 {
- "version": "1.46.0",
+ "version": "1.47.0",
  "date": "2026-12-25",
  "notes": [
-  "Juegos de Xbox sin instalar en la Biblioteca, con una clave gratuita de OpenXBL",
-  "Instalar abre su ficha en Microsoft Store",
-  "Logros de Xbox"
+  "Las partidas de los recomps se sincronizan: HELIX averigua donde guarda cada uno",
+  "Lee su documentacion, su configuracion y la forma de sus carpetas",
+  "Si no esta seguro, te ensena los sitios posibles"
  ],
- "size": 16060611,
- "file": "versiones/HELIX_1.46.0_portable.zip"
+ "size": 16263929,
+ "file": "versiones/HELIX_1.47.0_portable.zip"
 }
