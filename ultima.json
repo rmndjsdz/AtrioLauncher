@@ -1,12 +1,12 @@
 {
- "version": "1.62.0",
+ "version": "1.63.0",
  "date": "2026-12-27",
  "notes": [
-  "Abrir cualquier programa y cerrar el que se atasque.",
-  "- Pulsa el stick derecho: todo lo instalado, con buscador, y también órdenes, carpetas y direcciones, como en «Ejecutar».",
-  "- LB y RB pasan a lo que está en marcha: lo que gasta cada programa, ir a su ventana, cerrarlo o forzarlo. También en el overlay.",
-  "- En las ventanas de otros programas, X es el clic derecho y la cruceta, las flechas."
+  "Colocar la ventana de cualquier programa con el mando.",
+  "- En Programas, En marcha: toda la pantalla, media, un cuarto o centrada, y a la otra pantalla con RB. Se ve en un plano y se puede deshacer.",
+  "- «Abrirlo siempre así»: HELIX recuerda el sitio y la pantalla de cada programa.",
+  "- Con la ventana delante, mantén LB: un stick la mueve, el otro cambia su tamaño, la cruceta la encaja e Y la minimiza."
  ],
- "size": 27386834,
- "file": "versiones/HELIX_1.62.0_portable.zip"
+ "size": 27387374,
+ "file": "versiones/HELIX_1.63.0_portable.zip"
 }
