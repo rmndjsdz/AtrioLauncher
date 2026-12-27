@@ -1,12 +1,12 @@
 {
- "version": "1.61.0",
+ "version": "1.62.0",
  "date": "2026-12-27",
  "notes": [
-  "Más rápido, y con centro de control.",
-  "- Centro de control en el menú y en el overlay: salida de sonido, pantalla y HDR, red y wifi, Bluetooth y bloquear el equipo.",
-  "- Arranca antes, las fichas se abren casi al instante y gasta menos en reposo.",
-  "- Un cambio de pantalla que no confirmes se deshace solo a los quince segundos."
+  "Abrir cualquier programa y cerrar el que se atasque.",
+  "- Pulsa el stick derecho: todo lo instalado, con buscador, y también órdenes, carpetas y direcciones, como en «Ejecutar».",
+  "- LB y RB pasan a lo que está en marcha: lo que gasta cada programa, ir a su ventana, cerrarlo o forzarlo. También en el overlay.",
+  "- En las ventanas de otros programas, X es el clic derecho y la cruceta, las flechas."
  ],
- "size": 27217719,
- "file": "versiones/HELIX_1.61.0_portable.zip"
+ "size": 27386834,
+ "file": "versiones/HELIX_1.62.0_portable.zip"
 }
