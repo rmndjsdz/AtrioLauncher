@@ -1,15 +1,13 @@
 {
- "version": "1.51.0",
+ "version": "1.52.0",
  "date": "2026-12-26",
  "notes": [
-  "Estilo nuevo: Vida.",
-  "- Estilo y vista de inicio Vida, a partir del tema de Hooandee para Steam Deck: tus juegos son burbujas de cristal sobre un mar de luz.",
-  "- Sin pestañas: Tienda, Trofeos, Ajustes y lo demás también son burbujas.",
-  "- Pantalla de bloqueo con reloj. Mantén pulsado para despegarla como una hoja o abrir la cremallera.",
-  "- Lámina de cada juego y multitarea en perspectiva, con LB o RB.",
-  "- Todos tus trofeos en una pantalla.",
-  "Los demás estilos no cambian."
+  "Mejoras en Vida y amigos de Steam.",
+  "- Las colecciones se ven en el inicio como burbujas con sus juegos dentro. Al abrirlas, crecen y los envuelven.",
+  "- Cada aplicación tiene su lámina antes de entrar, con su transición.",
+  "- Rebote al cambiar de página.",
+  "- Amigos de Steam: quién juega, mensajes, solicitudes y tu perfil. En Vida y en el menú de todos los estilos."
  ],
- "size": 26381315,
- "file": "versiones/HELIX_1.51.0_portable.zip"
+ "size": 26510999,
+ "file": "versiones/HELIX_1.52.0_portable.zip"
 }
