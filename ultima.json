@@ -1,12 +1,12 @@
 {
- "version": "1.59.0",
+ "version": "1.60.0",
  "date": "2026-12-27",
  "notes": [
-  "Programas que se abren con HELIX.",
-  "- En Ajustes, Al arrancar: elige un ejecutable, sus argumentos y si quieres mantenerlo oculto.",
-  "- Ocultos trabajan en segundo plano y ninguna de sus ventanas se ve. Los puedes enseñar, volver a ocultar o cerrar cuando quieras.",
-  "- Con una ventana a la vista, el stick mueve el puntero y el botón del overlay vuelve a HELIX."
+  "HELIX mide lo que tarda.",
+  "- En Ajustes, Sistema, HELIX por dentro: arranque, respuesta al mando, overlay, memoria y procesador, comparados con la versión anterior.",
+  "- Medir todos los estilos recorre los 17 y dice a cuántos fotogramas va cada uno. Dos minutos.",
+  "- Todo queda en este equipo y va en el registro si lo guardas."
  ],
- "size": 26887944,
- "file": "versiones/HELIX_1.59.0_portable.zip"
+ "size": 27094956,
+ "file": "versiones/HELIX_1.60.0_portable.zip"
 }
