@@ -1,11 +1,12 @@
 {
- "version": "1.57.0",
+ "version": "1.58.0",
  "date": "2026-12-26",
  "notes": [
-  "Duo: la portada se vuelve tráiler.",
-  "- A los tres segundos sobre un juego, su tráiler se ve dentro de la portada, desde el segundo diez.",
-  "- Se apaga en Ajustes, Apariencia."
+  "Estilo nuevo: Metro.",
+  "- Baldosas vivas en tres tamaños, 21 colores de énfasis y fondo negro o blanco.",
+  "- Biblioteca con índice alfabético y ficha en panorama.",
+  "- Está en Ajustes, Apariencia. Los demás estilos no cambian."
  ],
- "size": 26801970,
- "file": "versiones/HELIX_1.57.0_portable.zip"
+ "size": 26801670,
+ "file": "versiones/HELIX_1.58.0_portable.zip"
 }
