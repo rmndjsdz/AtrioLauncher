@@ -1,12 +1,12 @@
 {
- "version": "1.54.0",
+ "version": "1.55.0",
  "date": "2026-12-26",
  "notes": [
-  "Últimos agregados y un inicio más corto en Vida.",
-  "- Nueva lista en el inicio con los diez últimos juegos agregados, en todos los estilos.",
-  "- En Vida, el inicio enseña solo la lista elegida y, a continuación, las demás colecciones.",
-  "- Con Y sobre una colección de Vida, esa pasa a ser la lista del inicio."
+  "Vida se pinta con tus juegos.",
+  "- El fondo de cada página toma el color del primer juego, siempre dentro de la gama de Vida.",
+  "- También dentro de las colecciones.",
+  "- Si prefieres un color fijo, sigue en Ajustes, Apariencia, Color del fondo."
  ],
- "size": 26710647,
- "file": "versiones/HELIX_1.54.0_portable.zip"
+ "size": 26695457,
+ "file": "versiones/HELIX_1.55.0_portable.zip"
 }
