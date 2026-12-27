@@ -1,12 +1,11 @@
 {
- "version": "1.56.0",
+ "version": "1.57.0",
  "date": "2026-12-26",
  "notes": [
-  "Duo: cada icono abre una aplicación.",
-  "- Sin pestañas: las secciones crecen desde su icono y vuelven a él al salir.",
-  "- Cabecera propia, menos texto y Ajustes a pantalla completa.",
-  "- Corregida la fecha cortada en las últimas páginas del Navegador."
+  "Duo: la portada se vuelve tráiler.",
+  "- A los tres segundos sobre un juego, su tráiler se ve dentro de la portada, desde el segundo diez.",
+  "- Se apaga en Ajustes, Apariencia."
  ],
- "size": 26770389,
- "file": "versiones/HELIX_1.56.0_portable.zip"
+ "size": 26801970,
+ "file": "versiones/HELIX_1.57.0_portable.zip"
 }
