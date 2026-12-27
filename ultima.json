@@ -1,14 +1,12 @@
 {
- "version": "1.53.0",
+ "version": "1.54.0",
  "date": "2026-12-26",
  "notes": [
-  "Epic Games llega a HELIX.",
-  "- Entra con tu cuenta en Ajustes, Conexiones, y tendrás tu biblioteca entera, también lo que no tienes instalado.",
-  "- Instala juegos de Epic desde HELIX y sigue la descarga aquí.",
-  "- Logros con su rareza y las horas que cuenta Epic.",
-  "- Amigos de Epic, con sus juegos y sus logros.",
-  "- En la Tienda: lo que Epic regala, lo próximo y tu lista de deseos de Epic."
+  "Últimos agregados y un inicio más corto en Vida.",
+  "- Nueva lista en el inicio con los diez últimos juegos agregados, en todos los estilos.",
+  "- En Vida, el inicio enseña solo la lista elegida y, a continuación, las demás colecciones.",
+  "- Con Y sobre una colección de Vida, esa pasa a ser la lista del inicio."
  ],
- "size": 26691770,
- "file": "versiones/HELIX_1.53.0_portable.zip"
+ "size": 26710647,
+ "file": "versiones/HELIX_1.54.0_portable.zip"
 }
