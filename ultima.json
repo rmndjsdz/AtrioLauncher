@@ -1,13 +1,14 @@
 {
- "version": "1.52.0",
+ "version": "1.53.0",
  "date": "2026-12-26",
  "notes": [
-  "Mejoras en Vida y amigos de Steam.",
-  "- Las colecciones se ven en el inicio como burbujas con sus juegos dentro. Al abrirlas, crecen y los envuelven.",
-  "- Cada aplicación tiene su lámina antes de entrar, con su transición.",
-  "- Rebote al cambiar de página.",
-  "- Amigos de Steam: quién juega, mensajes, solicitudes y tu perfil. En Vida y en el menú de todos los estilos."
+  "Epic Games llega a HELIX.",
+  "- Entra con tu cuenta en Ajustes, Conexiones, y tendrás tu biblioteca entera, también lo que no tienes instalado.",
+  "- Instala juegos de Epic desde HELIX y sigue la descarga aquí.",
+  "- Logros con su rareza y las horas que cuenta Epic.",
+  "- Amigos de Epic, con sus juegos y sus logros.",
+  "- En la Tienda: lo que Epic regala, lo próximo y tu lista de deseos de Epic."
  ],
- "size": 26510999,
- "file": "versiones/HELIX_1.52.0_portable.zip"
+ "size": 26691770,
+ "file": "versiones/HELIX_1.53.0_portable.zip"
 }
