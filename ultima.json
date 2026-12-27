@@ -1,15 +1,15 @@
 {
- "version": "1.50.0",
+ "version": "1.51.0",
  "date": "2026-12-26",
  "notes": [
-  "Estilo nuevo: Duo.",
-  "- Estilo y vista de inicio Duo, a partir del tema de Hooandee para Steam Deck: portadas cuadradas, anillo de luz y dock de colores.",
-  "- Hoja de opciones de cada juego con logros, tiempo, partida en la nube y colecciones.",
-  "- Con otro juego abierto, pregunta si cerrarlo o dejarlo como está.",
-  "- Modo oscuro, claro o automático.",
-  "- Corregido: la ventana Aplicaciones abiertas salía descolocada en varios estilos.",
+  "Estilo nuevo: Vida.",
+  "- Estilo y vista de inicio Vida, a partir del tema de Hooandee para Steam Deck: tus juegos son burbujas de cristal sobre un mar de luz.",
+  "- Sin pestañas: Tienda, Trofeos, Ajustes y lo demás también son burbujas.",
+  "- Pantalla de bloqueo con reloj. Mantén pulsado para despegarla como una hoja o abrir la cremallera.",
+  "- Lámina de cada juego y multitarea en perspectiva, con LB o RB.",
+  "- Todos tus trofeos en una pantalla.",
   "Los demás estilos no cambian."
  ],
- "size": 25546901,
- "file": "versiones/HELIX_1.50.0_portable.zip"
+ "size": 26381315,
+ "file": "versiones/HELIX_1.51.0_portable.zip"
 }
