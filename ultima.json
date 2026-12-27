@@ -1,11 +1,11 @@
 {
- "version": "1.55.3",
+ "version": "1.55.4",
  "date": "2026-12-26",
  "notes": [
-  "Entrar en Epic: HELIX ya no se queda bloqueado.",
-  "- La ventana le pregunta a la propia página de Epic quién ha entrado, y se cierra sola.",
-  "- Si no te ve, un aviso dice qué ha encontrado."
+  "Entrar en Epic: otra forma de saber quién eres, y un diagnóstico.",
+  "- HELIX pregunta quién ha entrado a la página de la cuenta de Epic, no a la tienda.",
+  "- Al entrar se guarda «HELIX diagnostico Epic.txt» en Imágenes, HELIX. No lleva claves ni correos."
  ],
- "size": 26754160,
- "file": "versiones/HELIX_1.55.3_portable.zip"
+ "size": 26731847,
+ "file": "versiones/HELIX_1.55.4_portable.zip"
 }
