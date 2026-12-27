@@ -1,12 +1,12 @@
 {
- "version": "1.63.0",
+ "version": "1.64.0",
  "date": "2026-12-27",
  "notes": [
-  "Colocar la ventana de cualquier programa con el mando.",
-  "- En Programas, En marcha: toda la pantalla, media, un cuarto o centrada, y a la otra pantalla con RB. Se ve en un plano y se puede deshacer.",
-  "- «Abrirlo siempre así»: HELIX recuerda el sitio y la pantalla de cada programa.",
-  "- Con la ventana delante, mantén LB: un stick la mueve, el otro cambia su tamaño, la cruceta la encaja e Y la minimiza."
+  "Un estilo nuevo: Vitral.",
+  "- La pantalla es una vidriera. El arte de cada juego se corta en vidrio y el plomo sigue sus contornos; al cambiar de juego, todas las piezas giran.",
+  "- La luz sigue tu reloj, los logros forman un rosetón y la carga monta la vidriera pieza a pieza.",
+  "- Está en Ajustes, Apariencia. Los demás estilos siguen igual."
  ],
- "size": 27387374,
- "file": "versiones/HELIX_1.63.0_portable.zip"
+ "size": 27614997,
+ "file": "versiones/HELIX_1.64.0_portable.zip"
 }
