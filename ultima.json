@@ -1,10 +1,12 @@
 {
- "version": "1.55.5",
+ "version": "1.56.0",
  "date": "2026-12-26",
  "notes": [
-  "Los juegos instalados con el lanzador nuevo de Epic.",
-  "- Epic ha cambiado de lanzador, y el nuevo guarda lo instalado en otro sitio. HELIX lee ahora los dos."
+  "Duo: cada icono abre una aplicación.",
+  "- Sin pestañas: las secciones crecen desde su icono y vuelven a él al salir.",
+  "- Cabecera propia, menos texto y Ajustes a pantalla completa.",
+  "- Corregida la fecha cortada en las últimas páginas del Navegador."
  ],
- "size": 26767525,
- "file": "versiones/HELIX_1.55.5_portable.zip"
+ "size": 26770389,
+ "file": "versiones/HELIX_1.56.0_portable.zip"
 }
