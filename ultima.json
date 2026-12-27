@@ -1,12 +1,12 @@
 {
- "version": "1.58.0",
- "date": "2026-12-26",
+ "version": "1.59.0",
+ "date": "2026-12-27",
  "notes": [
-  "Estilo nuevo: Metro.",
-  "- Baldosas vivas en tres tamaños, 21 colores de énfasis y fondo negro o blanco.",
-  "- Biblioteca con índice alfabético y ficha en panorama.",
-  "- Está en Ajustes, Apariencia. Los demás estilos no cambian."
+  "Programas que se abren con HELIX.",
+  "- En Ajustes, Al arrancar: elige un ejecutable, sus argumentos y si quieres mantenerlo oculto.",
+  "- Ocultos trabajan en segundo plano y ninguna de sus ventanas se ve. Los puedes enseñar, volver a ocultar o cerrar cuando quieras.",
+  "- Con una ventana a la vista, el stick mueve el puntero y el botón del overlay vuelve a HELIX."
  ],
- "size": 26801670,
- "file": "versiones/HELIX_1.58.0_portable.zip"
+ "size": 26887944,
+ "file": "versiones/HELIX_1.59.0_portable.zip"
 }
