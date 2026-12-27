@@ -1,11 +1,11 @@
 {
- "version": "1.55.2",
+ "version": "1.55.3",
  "date": "2026-12-26",
  "notes": [
-  "Entrar en Epic, corregido de raíz.",
-  "- La ventana en la que entras ve quién eres y se cierra sola.",
-  "- HELIX espera a que la tienda de Epic tenga lista tu sesión antes de pedir tu biblioteca."
+  "Entrar en Epic: HELIX ya no se queda bloqueado.",
+  "- La ventana le pregunta a la propia página de Epic quién ha entrado, y se cierra sola.",
+  "- Si no te ve, un aviso dice qué ha encontrado."
  ],
- "size": 26749969,
- "file": "versiones/HELIX_1.55.2_portable.zip"
+ "size": 26754160,
+ "file": "versiones/HELIX_1.55.3_portable.zip"
 }
