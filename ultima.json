@@ -1,12 +1,11 @@
 {
- "version": "1.55.0",
+ "version": "1.55.1",
  "date": "2026-12-26",
  "notes": [
-  "Vida se pinta con tus juegos.",
-  "- El fondo de cada página toma el color del primer juego, siempre dentro de la gama de Vida.",
-  "- También dentro de las colecciones.",
-  "- Si prefieres un color fijo, sigue en Ajustes, Apariencia, Color del fondo."
+  "Corregida la entrada en Epic.",
+  "- Entrabas con tu cuenta y HELIX decía que no: Epic olvida la sesión al cerrar la ventana. Ahora se conserva.",
+  "- La ventana de Epic se cierra sola en cuanto te reconoce."
  ],
- "size": 26695457,
- "file": "versiones/HELIX_1.55.0_portable.zip"
+ "size": 26729307,
+ "file": "versiones/HELIX_1.55.1_portable.zip"
 }
