@@ -1,11 +1,10 @@
 {
- "version": "1.55.4",
+ "version": "1.55.5",
  "date": "2026-12-26",
  "notes": [
-  "Entrar en Epic: otra forma de saber quién eres, y un diagnóstico.",
-  "- HELIX pregunta quién ha entrado a la página de la cuenta de Epic, no a la tienda.",
-  "- Al entrar se guarda «HELIX diagnostico Epic.txt» en Imágenes, HELIX. No lleva claves ni correos."
+  "Los juegos instalados con el lanzador nuevo de Epic.",
+  "- Epic ha cambiado de lanzador, y el nuevo guarda lo instalado en otro sitio. HELIX lee ahora los dos."
  ],
- "size": 26731847,
- "file": "versiones/HELIX_1.55.4_portable.zip"
+ "size": 26767525,
+ "file": "versiones/HELIX_1.55.5_portable.zip"
 }
