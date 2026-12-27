@@ -1,12 +1,12 @@
 {
- "version": "1.60.0",
+ "version": "1.61.0",
  "date": "2026-12-27",
  "notes": [
-  "HELIX mide lo que tarda.",
-  "- En Ajustes, Sistema, HELIX por dentro: arranque, respuesta al mando, overlay, memoria y procesador, comparados con la versión anterior.",
-  "- Medir todos los estilos recorre los 17 y dice a cuántos fotogramas va cada uno. Dos minutos.",
-  "- Todo queda en este equipo y va en el registro si lo guardas."
+  "Más rápido, y con centro de control.",
+  "- Centro de control en el menú y en el overlay: salida de sonido, pantalla y HDR, red y wifi, Bluetooth y bloquear el equipo.",
+  "- Arranca antes, las fichas se abren casi al instante y gasta menos en reposo.",
+  "- Un cambio de pantalla que no confirmes se deshace solo a los quince segundos."
  ],
- "size": 27094956,
- "file": "versiones/HELIX_1.60.0_portable.zip"
+ "size": 27217719,
+ "file": "versiones/HELIX_1.61.0_portable.zip"
 }
