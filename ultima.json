@@ -1,11 +1,12 @@
 {
- "version": "1.70.2",
+ "version": "1.71.0",
  "date": "2026-12-28",
  "notes": [
-  "Ventana sin bordes, también en Ryse.",
-  "- Algunos juegos se ponen la barra del título después de abrirse, y se quedaba en pantalla. HELIX ahora la vuelve a quitar, también si pasas el juego a ventana desde su menú.",
-  "- El medidor arranca bien aunque el equipo se acabe de encender."
+  "Grabar el rendimiento para analizarlo después.",
+  "- «Grabar rendimiento», en Ajustes, En partida: guarda cada fotograma y, cada segundo, cómo van la gráfica, el procesador y las memorias. Está apagado, y si lo enciendes se apaga solo a las seis horas.",
+  "- «Ver las grabaciones»: la media, los mínimos, la gráfica de toda la partida y los peores tirones, con lo que pasaba a la vez.",
+  "- Cada una se puede exportar al escritorio o borrar. Se quedan en tu equipo, sin cuentas ni nombre de usuario."
  ],
- "size": 28005591,
- "file": "versiones/HELIX_1.70.2_portable.zip"
+ "size": 28072276,
+ "file": "versiones/HELIX_1.71.0_portable.zip"
 }
