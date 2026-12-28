@@ -1,12 +1,12 @@
 {
- "version": "1.68.1",
+ "version": "1.69.0",
  "date": "2026-12-28",
  "notes": [
-  "El overlay en juegos de pantalla completa exclusiva.",
-  "- En juegos como Ryse, el overlay se oía pero quedaba detrás. Ahora el juego se aparta mientras miras el menú y vuelve solo al cerrarlo.",
-  "- Los juegos que HELIX había marcado como «conserva el foco» vuelven al modo normal.",
-  "- Si en algún juego sigue sin verse: Configuración del juego, Foco del overlay, «El juego se aparta siempre»."
+  "Generar fotogramas en juegos que no lo traen.",
+  "- En la configuración de cada juego, «Generar fotogramas» enciende Smooth Motion, de NVIDIA, solo para ese juego. Vale para juegos de DirectX 11, DirectX 12 y Vulkan con una GeForce RTX 40 o 50.",
+  "- No copia nada en la carpeta del juego ni entra en él: es un ajuste del controlador, y al apagarlo queda como estaba.",
+  "- Si a tu equipo le falta algo para usarlo, HELIX te dice qué."
  ],
- "size": 27832690,
- "file": "versiones/HELIX_1.68.1_portable.zip"
+ "size": 27911702,
+ "file": "versiones/HELIX_1.69.0_portable.zip"
 }
