@@ -1,12 +1,12 @@
 {
- "version": "1.64.0",
+ "version": "1.65.0",
  "date": "2026-12-27",
  "notes": [
-  "Un estilo nuevo: Vitral.",
-  "- La pantalla es una vidriera. El arte de cada juego se corta en vidrio y el plomo sigue sus contornos; al cambiar de juego, todas las piezas giran.",
-  "- La luz sigue tu reloj, los logros forman un rosetón y la carga monta la vidriera pieza a pieza.",
-  "- Está en Ajustes, Apariencia. Los demás estilos siguen igual."
+  "Panal: una vista del inicio y un estilo nuevos.",
+  "- Tus juegos en una colmena, con lo último que has jugado en el centro. Cruceta en las cuatro direcciones, A juega, X abre la ficha, LT y RT cambian de lista.",
+  "- La vista toma los colores de tu estilo. El estilo Panal lo viste todo de oro y negro, con sus sonidos.",
+  "- Está en Ajustes, Apariencia."
  ],
- "size": 27614997,
- "file": "versiones/HELIX_1.64.0_portable.zip"
+ "size": 27734577,
+ "file": "versiones/HELIX_1.65.0_portable.zip"
 }
