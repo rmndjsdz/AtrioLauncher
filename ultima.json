@@ -1,14 +1,11 @@
 {
- "version": "1.73.0",
+ "version": "1.73.1",
  "date": "2026-12-28",
  "notes": [
-  "Puesta a punto: de un Windows recién instalado a jugar.",
-  "- La primera vez que se abre, HELIX te presenta lo que hace e instala lo que falta: Visual C++, DirectX, Steam, NVIDIA App y, si quieres, Ubisoft Connect. Todo de la página de su fabricante y con la firma comprobada.",
-  "- Instala también Eden, RPCS3 y Dolphin, te ayuda a conectar tus cuentas y claves, y eliges quién juega.",
-  "- Puedes hacer que el equipo arranque directo en HELIX, sin escritorio ni contraseña. Se deshace con un botón en Ajustes, Al arrancar.",
-  "- Antes de entrar por primera vez, prepara tu biblioteca y sus carátulas.",
-  "- Si ya usabas HELIX no verás nada nuevo al abrir. Para repasarla: Ajustes, Ayuda, «Repetir la puesta a punto»."
+  "Plex Media Server, en la puesta a punto.",
+  "- Nuevo programa opcional. HELIX lo instala, lo añade a Multimedia y lo deja en marcha.",
+  "- Si ya usas HELIX: Ajustes, Ayuda, «Repetir la puesta a punto»."
  ],
- "size": 28601499,
- "file": "versiones/HELIX_1.73.0_portable.zip"
+ "size": 28580322,
+ "file": "versiones/HELIX_1.73.1_portable.zip"
 }
