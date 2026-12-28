@@ -1,11 +1,11 @@
 {
- "version": "1.72.1",
+ "version": "1.72.2",
  "date": "2026-12-28",
  "notes": [
-  "La resolución del juego cambia sin apagar la tele.",
-  "- HELIX ya no cambia la señal que va a la pantalla: es la gráfica la que estira la imagen del juego. Si tu gráfica no lo admite, se hace como antes.",
-  "- Si HELIX se cerrara de golpe con un juego abierto, al volver a abrirlo la pantalla recupera tu resolución."
+  "Panal: ahora se mueve la selección y no los juegos.",
+  "- Las celdas se quedan quietas mientras eliges. El panal solo se desplaza, lo justo, cuando el juego elegido se saldría de la pantalla.",
+  "- Corregido: después de jugar, alguna celda se quedaba suelta en la pantalla o encima de otra, y un clic podía elegir otro juego."
  ],
- "size": 28085275,
- "file": "versiones/HELIX_1.72.1_portable.zip"
+ "size": 28085056,
+ "file": "versiones/HELIX_1.72.2_portable.zip"
 }
