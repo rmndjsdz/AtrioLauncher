@@ -1,13 +1,14 @@
 {
- "version": "1.66.1",
+ "version": "1.67.0",
  "date": "2026-12-28",
  "notes": [
-  "Corrección de la 1.66.",
-  "- Se quita la función de expulsar discos y el aviso al conectar uno. HELIX ya no puede desconectar nada.",
-  "- Si un disco tarda en estar listo al encender, sus juegos vuelven solos cuando aparece.",
-  "- Condiciones de Steam: si un juego tiene dos contratos seguidos, se pasa al segundo sin quedarse esperando.",
-  "- Después de aceptar, se ve cuándo Steam está preparando el juego, y se puede volver a pedir si no arranca."
+  "Perfiles, discos y condiciones de Steam.",
+  "- «¿Quién juega?»: suspender, reiniciar y apagar al pie de la pantalla, en los 19 estilos y con el dibujo de cada uno. Se baja con la cruceta. Reiniciar y apagar preguntan antes.",
+  "- Los juegos de un disco que todavía no está ya no salen como «Sin instalar»: se quedan en su sitio con «Esperando el disco» y se activan solos cuando aparece.",
+  "- Duo: la red y el mando con su carga, arriba a la derecha.",
+  "- Duo: la biblioteca dice cuántos juegos hay a la vista.",
+  "- Condiciones de Steam: si Steam se abre oculto con HELIX, su ventana se volvía a esconder al pedir verla. Ahora se queda a la vista."
  ],
- "size": 27850337,
- "file": "versiones/HELIX_1.66.1_portable.zip"
+ "size": 27827973,
+ "file": "versiones/HELIX_1.67.0_portable.zip"
 }
