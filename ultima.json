@@ -1,12 +1,13 @@
 {
- "version": "1.71.0",
+ "version": "1.72.0",
  "date": "2026-12-28",
  "notes": [
-  "Grabar el rendimiento para analizarlo después.",
-  "- «Grabar rendimiento», en Ajustes, En partida: guarda cada fotograma y, cada segundo, cómo van la gráfica, el procesador y las memorias. Está apagado, y si lo enciendes se apaga solo a las seis horas.",
-  "- «Ver las grabaciones»: la media, los mínimos, la gráfica de toda la partida y los peores tirones, con lo que pasaba a la vez.",
-  "- Cada una se puede exportar al escritorio o borrar. Se quedan en tu equipo, sin cuentas ni nombre de usuario."
+  "Resolución por juego.",
+  "- En Configurar, bajo «Ventana sin bordes», elige a qué resolución va el juego. La pantalla se pone así mientras dura y vuelve a la tuya al cerrarlo. Con una tele 4K, un juego a 1440p dibuja a 1440p.",
+  "- El medidor y las grabaciones distinguen los fotogramas generados: dicen cuántos dibuja el juego y cuántos ves en pantalla, y ya no los cuentan como tirones.",
+  "- Los menús ya no engañan: «Casi siempre» dice a cuánto fue el juego la mayor parte del tiempo. Las grabaciones que ya tenías se recalculan solas.",
+  "- Al exportar una grabación, el resultado se ve en la misma hoja."
  ],
- "size": 28072276,
- "file": "versiones/HELIX_1.71.0_portable.zip"
+ "size": 28120301,
+ "file": "versiones/HELIX_1.72.0_portable.zip"
 }
