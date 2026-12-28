@@ -1,11 +1,14 @@
 {
- "version": "1.72.2",
+ "version": "1.73.0",
  "date": "2026-12-28",
  "notes": [
-  "Panal: ahora se mueve la selección y no los juegos.",
-  "- Las celdas se quedan quietas mientras eliges. El panal solo se desplaza, lo justo, cuando el juego elegido se saldría de la pantalla.",
-  "- Corregido: después de jugar, alguna celda se quedaba suelta en la pantalla o encima de otra, y un clic podía elegir otro juego."
+  "Puesta a punto: de un Windows recién instalado a jugar.",
+  "- La primera vez que se abre, HELIX te presenta lo que hace e instala lo que falta: Visual C++, DirectX, Steam, NVIDIA App y, si quieres, Ubisoft Connect. Todo de la página de su fabricante y con la firma comprobada.",
+  "- Instala también Eden, RPCS3 y Dolphin, te ayuda a conectar tus cuentas y claves, y eliges quién juega.",
+  "- Puedes hacer que el equipo arranque directo en HELIX, sin escritorio ni contraseña. Se deshace con un botón en Ajustes, Al arrancar.",
+  "- Antes de entrar por primera vez, prepara tu biblioteca y sus carátulas.",
+  "- Si ya usabas HELIX no verás nada nuevo al abrir. Para repasarla: Ajustes, Ayuda, «Repetir la puesta a punto»."
  ],
- "size": 28085056,
- "file": "versiones/HELIX_1.72.2_portable.zip"
+ "size": 28601499,
+ "file": "versiones/HELIX_1.73.0_portable.zip"
 }
