@@ -1,13 +1,11 @@
 {
- "version": "1.72.0",
+ "version": "1.72.1",
  "date": "2026-12-28",
  "notes": [
-  "Resolución por juego.",
-  "- En Configurar, bajo «Ventana sin bordes», elige a qué resolución va el juego. La pantalla se pone así mientras dura y vuelve a la tuya al cerrarlo. Con una tele 4K, un juego a 1440p dibuja a 1440p.",
-  "- El medidor y las grabaciones distinguen los fotogramas generados: dicen cuántos dibuja el juego y cuántos ves en pantalla, y ya no los cuentan como tirones.",
-  "- Los menús ya no engañan: «Casi siempre» dice a cuánto fue el juego la mayor parte del tiempo. Las grabaciones que ya tenías se recalculan solas.",
-  "- Al exportar una grabación, el resultado se ve en la misma hoja."
+  "La resolución del juego cambia sin apagar la tele.",
+  "- HELIX ya no cambia la señal que va a la pantalla: es la gráfica la que estira la imagen del juego. Si tu gráfica no lo admite, se hace como antes.",
+  "- Si HELIX se cerrara de golpe con un juego abierto, al volver a abrirlo la pantalla recupera tu resolución."
  ],
- "size": 28120301,
- "file": "versiones/HELIX_1.72.0_portable.zip"
+ "size": 28085275,
+ "file": "versiones/HELIX_1.72.1_portable.zip"
 }
