@@ -1,14 +1,13 @@
 {
- "version": "1.67.0",
+ "version": "1.68.0",
  "date": "2026-12-28",
  "notes": [
-  "Perfiles, discos y condiciones de Steam.",
-  "- «¿Quién juega?»: suspender, reiniciar y apagar al pie de la pantalla, en los 19 estilos y con el dibujo de cada uno. Se baja con la cruceta. Reiniciar y apagar preguntan antes.",
-  "- Los juegos de un disco que todavía no está ya no salen como «Sin instalar»: se quedan en su sitio con «Esperando el disco» y se activan solos cuando aparece.",
-  "- Duo: la red y el mando con su carga, arriba a la derecha.",
-  "- Duo: la biblioteca dice cuántos juegos hay a la vista.",
-  "- Condiciones de Steam: si Steam se abre oculto con HELIX, su ventana se volvía a esconder al pedir verla. Ahora se queda a la vista."
+  "Condiciones de los juegos de Steam, sin su ventana.",
+  "- Si un juego tiene condiciones por aceptar, HELIX lo sabe antes de abrirlo y te lo pregunta: «Aceptar y jugar» o «Aceptar siempre». Steam se reinicia unos segundos, sin ventana, y el juego se abre solo.",
+  "- «Aceptar siempre» vale para todos tus juegos y se cambia en Ajustes, Biblioteca.",
+  "- Corregido: la ventana de Steam se volvía a abrir al cerrarla, y salía la tienda en vez de la pregunta.",
+  "- Instalar en otro disco vuelve a funcionar con el Steam de diciembre, que guarda sus datos de otra manera."
  ],
- "size": 27827973,
- "file": "versiones/HELIX_1.67.0_portable.zip"
+ "size": 27830292,
+ "file": "versiones/HELIX_1.68.0_portable.zip"
 }
