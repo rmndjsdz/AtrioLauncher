@@ -1,13 +1,12 @@
 {
- "version": "1.68.0",
+ "version": "1.68.1",
  "date": "2026-12-28",
  "notes": [
-  "Condiciones de los juegos de Steam, sin su ventana.",
-  "- Si un juego tiene condiciones por aceptar, HELIX lo sabe antes de abrirlo y te lo pregunta: «Aceptar y jugar» o «Aceptar siempre». Steam se reinicia unos segundos, sin ventana, y el juego se abre solo.",
-  "- «Aceptar siempre» vale para todos tus juegos y se cambia en Ajustes, Biblioteca.",
-  "- Corregido: la ventana de Steam se volvía a abrir al cerrarla, y salía la tienda en vez de la pregunta.",
-  "- Instalar en otro disco vuelve a funcionar con el Steam de diciembre, que guarda sus datos de otra manera."
+  "El overlay en juegos de pantalla completa exclusiva.",
+  "- En juegos como Ryse, el overlay se oía pero quedaba detrás. Ahora el juego se aparta mientras miras el menú y vuelve solo al cerrarlo.",
+  "- Los juegos que HELIX había marcado como «conserva el foco» vuelven al modo normal.",
+  "- Si en algún juego sigue sin verse: Configuración del juego, Foco del overlay, «El juego se aparta siempre»."
  ],
- "size": 27830292,
- "file": "versiones/HELIX_1.68.0_portable.zip"
+ "size": 27832690,
+ "file": "versiones/HELIX_1.68.1_portable.zip"
 }
