@@ -1,11 +1,11 @@
 {
- "version": "1.70.1",
+ "version": "1.70.2",
  "date": "2026-12-28",
  "notes": [
-  "Arreglado «Generar fotogramas» en las RTX 40 y 50.",
-  "- Al encenderlo salía «El controlador de NVIDIA no ha guardado el cambio». HELIX preguntaba por ese ajuste de una forma que el controlador no contesta; ahora lo lee y lo quita bien.",
-  "- Si algo falla, el registro apunta qué ha contestado el controlador."
+  "Ventana sin bordes, también en Ryse.",
+  "- Algunos juegos se ponen la barra del título después de abrirse, y se quedaba en pantalla. HELIX ahora la vuelve a quitar, también si pasas el juego a ventana desde su menú.",
+  "- El medidor arranca bien aunque el equipo se acabe de encender."
  ],
- "size": 27976526,
- "file": "versiones/HELIX_1.70.1_portable.zip"
+ "size": 28005591,
+ "file": "versiones/HELIX_1.70.2_portable.zip"
 }
