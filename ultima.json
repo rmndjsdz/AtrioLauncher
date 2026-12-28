@@ -1,12 +1,15 @@
 {
- "version": "1.65.0",
- "date": "2026-12-27",
+ "version": "1.66.0",
+ "date": "2026-12-28",
  "notes": [
-  "Panal: una vista del inicio y un estilo nuevos.",
-  "- Tus juegos en una colmena, con lo último que has jugado en el centro. Cruceta en las cuatro direcciones, A juega, X abre la ficha, LT y RT cambian de lista.",
-  "- La vista toma los colores de tu estilo. El estilo Panal lo viste todo de oro y negro, con sus sonidos.",
-  "- Está en Ajustes, Apariencia."
+  "Elige en qué disco se instala cada juego de Steam, y mira qué ocupa cada uno.",
+  "- Instalar: elige el disco con el mando y ve cuánto quedará libre. Steam se reinicia solo, sin ventana.",
+  "- Almacenamiento: tus discos, los juegos que hay en cada uno por tamaño, y expulsar un USB con X. Está en el menú y en el centro de control.",
+  "- Si Steam pide aceptar las condiciones de un juego, HELIX te avisa y te las enseña. Ya no se queda esperando.",
+  "- El arte de los juegos de un emulador llega al añadirlo, sin entrar en cada uno.",
+  "- La barra de arriba ya no se amontona: descargas, aplicaciones abiertas y avisos son dibujos y cifras, y al detalle se llega por Avisos, en el menú.",
+  "- Las capturas ya no se apiñan cuando hay muchas."
  ],
- "size": 27734577,
- "file": "versiones/HELIX_1.65.0_portable.zip"
+ "size": 27814062,
+ "file": "versiones/HELIX_1.66.0_portable.zip"
 }
