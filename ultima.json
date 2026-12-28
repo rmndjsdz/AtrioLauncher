@@ -1,12 +1,14 @@
 {
- "version": "1.69.0",
+ "version": "1.70.0",
  "date": "2026-12-28",
  "notes": [
-  "Generar fotogramas en juegos que no lo traen.",
-  "- En la configuración de cada juego, «Generar fotogramas» enciende Smooth Motion, de NVIDIA, solo para ese juego. Vale para juegos de DirectX 11, DirectX 12 y Vulkan con una GeForce RTX 40 o 50.",
-  "- No copia nada en la carpeta del juego ni entra en él: es un ajuste del controlador, y al apagarlo queda como estaba.",
-  "- Si a tu equipo le falta algo para usarlo, HELIX te dice qué."
+  "Medidor de rendimiento sobre el juego.",
+  "- FPS, media, 1 % y 0,1 % bajos, tiempo por fotograma con su línea, y uso de gráfica, VRAM, procesador y RAM, con temperaturas. Se enciende en el overlay o en Ajustes, En partida.",
+  "- Está hecho en HELIX: no entra en el juego y nada sale de tu equipo.",
+  "- Para contar los FPS, Windows pide un permiso una sola vez. Dáselo en Ajustes, En partida, y cierra sesión o reinicia. Ahí mismo se quita.",
+  "- Al salir del juego, HELIX te dice cómo ha ido.",
+  "- La temperatura del procesador solo sale con Core Temp o HWiNFO abiertos."
  ],
- "size": 27911702,
- "file": "versiones/HELIX_1.69.0_portable.zip"
+ "size": 27992157,
+ "file": "versiones/HELIX_1.70.0_portable.zip"
 }
