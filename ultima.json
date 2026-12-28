@@ -1,15 +1,13 @@
 {
- "version": "1.66.0",
+ "version": "1.66.1",
  "date": "2026-12-28",
  "notes": [
-  "Elige en qué disco se instala cada juego de Steam, y mira qué ocupa cada uno.",
-  "- Instalar: elige el disco con el mando y ve cuánto quedará libre. Steam se reinicia solo, sin ventana.",
-  "- Almacenamiento: tus discos, los juegos que hay en cada uno por tamaño, y expulsar un USB con X. Está en el menú y en el centro de control.",
-  "- Si Steam pide aceptar las condiciones de un juego, HELIX te avisa y te las enseña. Ya no se queda esperando.",
-  "- El arte de los juegos de un emulador llega al añadirlo, sin entrar en cada uno.",
-  "- La barra de arriba ya no se amontona: descargas, aplicaciones abiertas y avisos son dibujos y cifras, y al detalle se llega por Avisos, en el menú.",
-  "- Las capturas ya no se apiñan cuando hay muchas."
+  "Corrección de la 1.66.",
+  "- Se quita la función de expulsar discos y el aviso al conectar uno. HELIX ya no puede desconectar nada.",
+  "- Si un disco tarda en estar listo al encender, sus juegos vuelven solos cuando aparece.",
+  "- Condiciones de Steam: si un juego tiene dos contratos seguidos, se pasa al segundo sin quedarse esperando.",
+  "- Después de aceptar, se ve cuándo Steam está preparando el juego, y se puede volver a pedir si no arranca."
  ],
- "size": 27814062,
- "file": "versiones/HELIX_1.66.0_portable.zip"
+ "size": 27850337,
+ "file": "versiones/HELIX_1.66.1_portable.zip"
 }
