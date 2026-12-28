@@ -1,14 +1,11 @@
 {
- "version": "1.70.0",
+ "version": "1.70.1",
  "date": "2026-12-28",
  "notes": [
-  "Medidor de rendimiento sobre el juego.",
-  "- FPS, media, 1 % y 0,1 % bajos, tiempo por fotograma con su línea, y uso de gráfica, VRAM, procesador y RAM, con temperaturas. Se enciende en el overlay o en Ajustes, En partida.",
-  "- Está hecho en HELIX: no entra en el juego y nada sale de tu equipo.",
-  "- Para contar los FPS, Windows pide un permiso una sola vez. Dáselo en Ajustes, En partida, y cierra sesión o reinicia. Ahí mismo se quita.",
-  "- Al salir del juego, HELIX te dice cómo ha ido.",
-  "- La temperatura del procesador solo sale con Core Temp o HWiNFO abiertos."
+  "Arreglado «Generar fotogramas» en las RTX 40 y 50.",
+  "- Al encenderlo salía «El controlador de NVIDIA no ha guardado el cambio». HELIX preguntaba por ese ajuste de una forma que el controlador no contesta; ahora lo lee y lo quita bien.",
+  "- Si algo falla, el registro apunta qué ha contestado el controlador."
  ],
- "size": 27992157,
- "file": "versiones/HELIX_1.70.0_portable.zip"
+ "size": 27976526,
+ "file": "versiones/HELIX_1.70.1_portable.zip"
 }
