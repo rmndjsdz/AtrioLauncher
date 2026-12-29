@@ -18,6 +18,11 @@ Con **HELIX para Android** ves tu biblioteca, instalas y abres juegos en el PC y
 2. En el PC, abre **Ajustes, Teléfono**, enciende el acceso y elige **Emparejar un teléfono**.
 3. En el teléfono, escanea el código y acepta en la pantalla del PC. Los dos tienen que estar en la misma red.
 
+Para **jugar en el teléfono** (HELIX 1.83.0 o posterior y la aplicación 1.1.0):
+
+1. En el PC, en **Ajustes, Teléfono**, elige **Preparar este PC**. Instala [Sunshine](https://github.com/LizardByte/Sunshine), que envía la imagen, y el controlador de mando [ViGEmBus](https://github.com/nefarius/ViGEmBus).
+2. En el teléfono, abre un juego y elige **Jugar aquí**. La primera vez te guía para instalar y emparejar [Moonlight](https://moonlight-stream.org).
+
 Huella SHA-256 del certificado del APK:
 
 ```
