@@ -1,12 +1,14 @@
 {
- "version": "1.79.0",
- "date": "2026-12-28",
+ "version": "1.80.0",
+ "date": "2026-12-29",
  "notes": [
-  "Fotogramas generados en los emuladores, juego a juego.",
-  "- En Configurar, «Generar fotogramas» sirve ahora en Dolphin, RPCS3 y Eden: los juegos de 30 se ven a 60.",
-  "- Solo en los que marques; los que ya van a 60 siguen igual.",
-  "- El permiso se pide una vez con cada emulador."
+  "Epic a tu manera: con su lanzador o desde HELIX.",
+  "- La puesta a punto pregunta cómo quieres instalar los juegos de Epic. También en Ajustes, Conexiones.",
+  "- Clásica, asistida: como hasta ahora. Si falta el lanzador de Epic, HELIX lo instala.",
+  "- Moderna, desde HELIX: eliges el disco, y se descarga, pausa, actualiza y desinstala aquí, con el mando.",
+  "- La moderna usa Legendary, un programa libre ajeno a Epic. No es una vía oficial.",
+  "- Si el juego ya está en el disco, se puede usar sin volver a descargarlo."
  ],
- "size": 28730928,
- "file": "versiones/HELIX_1.79.0_portable.zip"
+ "size": 28881256,
+ "file": "versiones/HELIX_1.80.0_portable.zip"
 }
