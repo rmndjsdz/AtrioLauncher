@@ -1,14 +1,15 @@
 {
- "version": "1.76.0",
+ "version": "1.77.0",
  "date": "2026-12-28",
  "notes": [
-  "Windows, para jugar.",
-  "- Nuevo paso en la puesta a punto con lo que le sobra a Windows. Todo opcional y sin marcar.",
-  "- Que Steam, Ubisoft y Epic no arranquen solos.",
-  "- Apagar la integridad de memoria, con el aviso de lo que se pierde. Se vuelve a encender en Ajustes.",
-  "- Limpiar los restos de actualizaciones, con su avance.",
-  "- También en Ajustes, Al arrancar."
+  "Tiendas con tu sesión y emuladores a tu gusto.",
+  "- Nuevo paso en la puesta a punto: HELIX abre Steam, Ubisoft Connect y las demás tiendas para que entres en cada una.",
+  "- Ajustes recomendados de un botón, también en los emuladores que ya tenías.",
+  "- Eden: español latinoamericano, región USA, 2x, tu mando y sin preguntar al cerrar.",
+  "- Eden usa solo el mando que tengas conectado al abrir cada juego.",
+  "- RPCS3: español, 4K y mando.",
+  "- Dolphin: español, 4K y mando de GameCube."
  ],
- "size": 28665560,
- "file": "versiones/HELIX_1.76.0_portable.zip"
+ "size": 28750546,
+ "file": "versiones/HELIX_1.77.0_portable.zip"
 }
