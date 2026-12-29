@@ -1,15 +1,13 @@
 {
- "version": "1.74.0",
+ "version": "1.75.0",
  "date": "2026-12-28",
  "notes": [
-  "Emuladores listos para jugar.",
-  "- Después de instalarlos, HELIX pone tus claves y tu firmware en su sitio, y tus carpetas de juegos, actualizaciones y DLC.",
-  "- Eden y Dolphin quedan portátiles, con todo junto a su programa. Dolphin, además, con sus tres mandos de Wii creados.",
-  "- RPCS3 instala el firmware de PS3 sin abrir ventanas.",
-  "- Recupera una copia anterior: partidas, ajustes, claves y firmware de una vez.",
-  "- También en Emuladores, para los que ya tenías.",
-  "- La bienvenida estrena capturas."
+  "Energía, pensada para jugar.",
+  "- La puesta a punto pregunta cuándo apagar la pantalla y cuándo suspender, y pone Windows en alto rendimiento.",
+  "- Opcional: apagar la hibernación, que libera varios gigas.",
+  "- El mando ya cuenta como actividad: ni la pantalla ni el equipo se duermen mientras lo usas. Una descarga en marcha tampoco se corta.",
+  "- Todo se cambia después en Ajustes, Al arrancar."
  ],
- "size": 28647647,
- "file": "versiones/HELIX_1.74.0_portable.zip"
+ "size": 28625888,
+ "file": "versiones/HELIX_1.75.0_portable.zip"
 }
