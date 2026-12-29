@@ -1,12 +1,12 @@
 {
- "version": "1.78.0",
+ "version": "1.79.0",
  "date": "2026-12-28",
  "notes": [
-  "Fotogramas al ritmo de tu pantalla.",
-  "- En Ajustes, En partida: 60 fotogramas estables en todos los juegos, con un solo permiso.",
-  "- En cada juego, en Configurar: 60, 30 o sin límite.",
-  "- Lo hace el controlador de NVIDIA, sin entrar en el juego. Al quitarlo vuelve lo que tenías."
+  "Fotogramas generados en los emuladores, juego a juego.",
+  "- En Configurar, «Generar fotogramas» sirve ahora en Dolphin, RPCS3 y Eden: los juegos de 30 se ven a 60.",
+  "- Solo en los que marques; los que ya van a 60 siguen igual.",
+  "- El permiso se pide una vez con cada emulador."
  ],
- "size": 28715229,
- "file": "versiones/HELIX_1.78.0_portable.zip"
+ "size": 28730928,
+ "file": "versiones/HELIX_1.79.0_portable.zip"
 }
