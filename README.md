@@ -23,6 +23,13 @@ Para **jugar en el teléfono** (HELIX 1.83.0 o posterior y la aplicación 1.1.0)
 1. En el PC, en **Ajustes, Teléfono**, elige **Preparar este PC**. Instala [Sunshine](https://github.com/LizardByte/Sunshine), que envía la imagen, y el controlador de mando [ViGEmBus](https://github.com/nefarius/ViGEmBus).
 2. En el teléfono, abre un juego y elige **Jugar aquí**. La primera vez te guía para instalar y emparejar [Moonlight](https://moonlight-stream.org).
 
+**Avisos con la aplicación cerrada** (HELIX 1.84.0 y la aplicación 1.2.0): en el teléfono, en la página del PC, elige **Encender los avisos**. Te dice cuándo un juego está listo o si su descarga falla.
+
+Para **entrar desde fuera de casa** (las mismas versiones):
+
+1. En el PC, en **Ajustes, Teléfono, Fuera de casa**, elige **Preparar la entrada desde fuera**. Instala [Tailscale](https://tailscale.com), que pide una cuenta, y enseña un código para entrar.
+2. En el teléfono, instala Tailscale, entra con la misma cuenta y déjalo conectado. HELIX lo usa cuando no estás en casa.
+
 Huella SHA-256 del certificado del APK:
 
 ```

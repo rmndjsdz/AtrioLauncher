@@ -1,12 +1,12 @@
 {
- "version": "1.83.1",
+ "version": "1.84.0",
  "date": "2026-12-29",
  "notes": [
-  "Arreglos al abrir juegos.",
-  "- DOOM y otros juegos que esperan a tener el foco ya no se quedan en «Casi listo»: HELIX se lo da y, si hace falta, enseña el juego tal como está.",
-  "- Si vuelves al panel mientras un juego termina de abrirse, se queda en las aplicaciones abiertas y puedes retomarlo o cerrarlo.",
-  "- Un juego de Steam o Epic que ya estaba abierto por su cuenta se retoma, en vez de esperar para siempre."
+  "El teléfono, con la aplicación cerrada y desde fuera de casa.",
+  "- Avisos en el teléfono cuando un juego está listo en el PC o su descarga falla, aunque la aplicación esté cerrada. Se encienden en el teléfono, en la página del PC.",
+  "- Entrar desde fuera de casa con Tailscale, sin abrir nada en el router. Se prepara en Ajustes, Teléfono, Fuera de casa.",
+  "- Hace falta HELIX para Android 1.2.0: está en la carpeta android del repositorio."
  ],
- "size": 30219758,
- "file": "versiones/HELIX_1.83.1_portable.zip"
+ "size": 30311969,
+ "file": "versiones/HELIX_1.84.0_portable.zip"
 }
