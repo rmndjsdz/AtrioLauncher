@@ -1,11 +1,15 @@
 {
- "version": "1.73.1",
+ "version": "1.74.0",
  "date": "2026-12-28",
  "notes": [
-  "Plex Media Server, en la puesta a punto.",
-  "- Nuevo programa opcional. HELIX lo instala, lo añade a Multimedia y lo deja en marcha.",
-  "- Si ya usas HELIX: Ajustes, Ayuda, «Repetir la puesta a punto»."
+  "Emuladores listos para jugar.",
+  "- Después de instalarlos, HELIX pone tus claves y tu firmware en su sitio, y tus carpetas de juegos, actualizaciones y DLC.",
+  "- Eden y Dolphin quedan portátiles, con todo junto a su programa. Dolphin, además, con sus tres mandos de Wii creados.",
+  "- RPCS3 instala el firmware de PS3 sin abrir ventanas.",
+  "- Recupera una copia anterior: partidas, ajustes, claves y firmware de una vez.",
+  "- También en Emuladores, para los que ya tenías.",
+  "- La bienvenida estrena capturas."
  ],
- "size": 28580322,
- "file": "versiones/HELIX_1.73.1_portable.zip"
+ "size": 28647647,
+ "file": "versiones/HELIX_1.74.0_portable.zip"
 }
