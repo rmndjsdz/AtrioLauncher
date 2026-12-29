@@ -10,6 +10,20 @@ Aquí se publican las versiones de **HELIX**, un lanzador de juegos tipo consola
 
 A partir de ahí, HELIX avisa cuando hay una versión nueva, la instala si aceptas y se reinicia. El aviso se apaga en Ajustes, Ayuda.
 
+## En el teléfono (Android)
+
+Con **HELIX para Android** ves tu biblioteca, instalas y abres juegos en el PC y sigues las descargas. Hace falta HELIX 1.82.0 o posterior en el PC, y Android 8 o posterior.
+
+1. Descarga el APK de la carpeta [android](https://github.com/rmndjsdz/AtrioLauncher/tree/main/android) y ábrelo en el teléfono. Android pedirá permiso para instalarlo.
+2. En el PC, abre **Ajustes, Teléfono**, enciende el acceso y elige **Emparejar un teléfono**.
+3. En el teléfono, escanea el código y acepta en la pantalla del PC. Los dos tienen que estar en la misma red.
+
+Huella SHA-256 del certificado del APK:
+
+```
+a4ec262fdbea9f4e5886c293514718f37d802f76967ac48398f3d75a8ae16057
+```
+
 ## Firma
 
 Cada versión lleva dentro una ficha firmada (Ed25519) con la huella de todos sus archivos. HELIX comprueba la firma antes de instalar y descarta lo que no la lleve. Clave pública:
