@@ -1,13 +1,14 @@
 {
- "version": "1.75.0",
+ "version": "1.76.0",
  "date": "2026-12-28",
  "notes": [
-  "Energía, pensada para jugar.",
-  "- La puesta a punto pregunta cuándo apagar la pantalla y cuándo suspender, y pone Windows en alto rendimiento.",
-  "- Opcional: apagar la hibernación, que libera varios gigas.",
-  "- El mando ya cuenta como actividad: ni la pantalla ni el equipo se duermen mientras lo usas. Una descarga en marcha tampoco se corta.",
-  "- Todo se cambia después en Ajustes, Al arrancar."
+  "Windows, para jugar.",
+  "- Nuevo paso en la puesta a punto con lo que le sobra a Windows. Todo opcional y sin marcar.",
+  "- Que Steam, Ubisoft y Epic no arranquen solos.",
+  "- Apagar la integridad de memoria, con el aviso de lo que se pierde. Se vuelve a encender en Ajustes.",
+  "- Limpiar los restos de actualizaciones, con su avance.",
+  "- También en Ajustes, Al arrancar."
  ],
- "size": 28625888,
- "file": "versiones/HELIX_1.75.0_portable.zip"
+ "size": 28665560,
+ "file": "versiones/HELIX_1.76.0_portable.zip"
 }
