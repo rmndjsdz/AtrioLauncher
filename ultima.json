@@ -1,15 +1,12 @@
 {
- "version": "1.77.0",
+ "version": "1.78.0",
  "date": "2026-12-28",
  "notes": [
-  "Tiendas con tu sesión y emuladores a tu gusto.",
-  "- Nuevo paso en la puesta a punto: HELIX abre Steam, Ubisoft Connect y las demás tiendas para que entres en cada una.",
-  "- Ajustes recomendados de un botón, también en los emuladores que ya tenías.",
-  "- Eden: español latinoamericano, región USA, 2x, tu mando y sin preguntar al cerrar.",
-  "- Eden usa solo el mando que tengas conectado al abrir cada juego.",
-  "- RPCS3: español, 4K y mando.",
-  "- Dolphin: español, 4K y mando de GameCube."
+  "Fotogramas al ritmo de tu pantalla.",
+  "- En Ajustes, En partida: 60 fotogramas estables en todos los juegos, con un solo permiso.",
+  "- En cada juego, en Configurar: 60, 30 o sin límite.",
+  "- Lo hace el controlador de NVIDIA, sin entrar en el juego. Al quitarlo vuelve lo que tenías."
  ],
- "size": 28750546,
- "file": "versiones/HELIX_1.77.0_portable.zip"
+ "size": 28715229,
+ "file": "versiones/HELIX_1.78.0_portable.zip"
 }
