@@ -1,14 +1,14 @@
 {
- "version": "1.82.0",
+ "version": "1.83.0",
  "date": "2026-12-29",
  "notes": [
-  "Preparado para manejar HELIX desde el teléfono.",
-  "- Nuevo apartado en Ajustes: Teléfono. Apagado de fábrica; mientras lo esté, HELIX no abre nada en la red.",
-  "- Se empareja con un código que solo se ve en la pantalla y siempre pide tu «sí».",
-  "- Tú decides qué puede hacer cada teléfono: instalar, abrir juegos, el volumen o apagar el PC.",
-  "- Solo funciona desde la red de tu casa y con la conexión cifrada.",
-  "- La aplicación para Android todavía no está: esta es la parte del PC."
+  "Jugar en el teléfono: el juego corre en el PC y se ve y se maneja desde el móvil.",
+  "- En Ajustes, Teléfono, «Preparar este PC» instala Sunshine y el controlador de mando, y los deja listos.",
+  "- Con HELIX para Android 1.1.0, cada juego tiene «Jugar aquí». La primera vez te guía para emparejar Moonlight.",
+  "- El juego se abre cuando el teléfono ya está dentro, con la pantalla del PC adaptada a él. Al salir, vuelve a su resolución.",
+  "- Al terminar eliges: dejarlo abierto, cerrarlo, o cerrarlo y suspender el PC.",
+  "- Es un permiso aparte de cada teléfono, y al quitarlo se le saca también de Sunshine."
  ],
- "size": 30132998,
- "file": "versiones/HELIX_1.82.0_portable.zip"
+ "size": 30239164,
+ "file": "versiones/HELIX_1.83.0_portable.zip"
 }
