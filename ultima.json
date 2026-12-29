@@ -1,14 +1,14 @@
 {
- "version": "1.80.0",
+ "version": "1.81.0",
  "date": "2026-12-29",
  "notes": [
-  "Epic a tu manera: con su lanzador o desde HELIX.",
-  "- La puesta a punto pregunta cómo quieres instalar los juegos de Epic. También en Ajustes, Conexiones.",
-  "- Clásica, asistida: como hasta ahora. Si falta el lanzador de Epic, HELIX lo instala.",
-  "- Moderna, desde HELIX: eliges el disco, y se descarga, pausa, actualiza y desinstala aquí, con el mando.",
-  "- La moderna usa Legendary, un programa libre ajeno a Epic. No es una vía oficial.",
-  "- Si el juego ya está en el disco, se puede usar sin volver a descargarlo."
+  "Pantalla de Descargas.",
+  "- Lo que baja, la cola, la velocidad con su gráfica, el disco y lo que falta, de Steam y de Epic.",
+  "- Se abre desde el icono de arriba a la derecha, el menú, el overlay o pulsando el stick izquierdo.",
+  "- En Epic desde HELIX, «Descargar ahora» pone un juego delante de los demás.",
+  "- Desde el overlay puedes seguir una descarga de Epic sin cerrar el juego.",
+  "- Corregido: una descarga de Epic cortada en mal momento podía quedar como instalada sin estar completa. HELIX revisa las que ya tengas y baja lo que falte."
  ],
- "size": 28881256,
- "file": "versiones/HELIX_1.80.0_portable.zip"
+ "size": 28963662,
+ "file": "versiones/HELIX_1.81.0_portable.zip"
 }
