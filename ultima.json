@@ -1,10 +1,10 @@
 {
- "version": "1.84.2",
+ "version": "1.84.3",
  "date": "2026-12-29",
  "notes": [
-  "La biblioteca con «Sin instalar».",
-  "- Las carátulas de los juegos sin instalar vuelven a ir en su fila. Antes salían estiradas, unas encima de otras, en el centro de la pantalla."
+  "Los muñecos de «Rubber hose».",
+  "- El rebote de los muñecos vuelve a ser el suyo: se aplastan y se estiran al compás. Antes otra animación con el mismo nombre se lo quitaba."
  ],
- "size": 30331954,
- "file": "versiones/HELIX_1.84.2_portable.zip"
+ "size": 30338022,
+ "file": "versiones/HELIX_1.84.3_portable.zip"
 }
