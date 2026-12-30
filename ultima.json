@@ -1,10 +1,10 @@
 {
- "version": "1.84.4",
+ "version": "1.84.5",
  "date": "2026-12-30",
  "notes": [
-  "﻿La biblioteca de Monolito.",
-  "- La Biblioteca del estilo Monolito vuelve a ser la suya: compartia el nombre de una clase con el mosaico de Â«Â¿Quien juega?Â» y eso le cambiaba el aspecto."
+  "﻿Pluto TV en Multimedia.",
+  "- Pluto TV se suma a Multimedia como un servicio de una pulsaciÃ³n (igual que Disney+ o Twitch) y estrena su propia vista de televisiÃ³n: guÃ­a de canales en directo por categorÃ­as, cambio de canal con el mando, bÃºsqueda con teclado en pantalla y reproductor con A para pausar. La web real sigue debajo y es la que reproduce."
  ],
- "size": 30323545,
- "file": "versiones/HELIX_1.84.4_portable.zip"
+ "size": 30318337,
+ "file": "versiones/HELIX_1.84.5_portable.zip"
 }
