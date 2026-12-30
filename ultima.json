@@ -1,10 +1,10 @@
 {
- "version": "1.84.3",
- "date": "2026-12-29",
+ "version": "1.84.4",
+ "date": "2026-12-30",
  "notes": [
-  "Los muñecos de «Rubber hose».",
-  "- El rebote de los muñecos vuelve a ser el suyo: se aplastan y se estiran al compás. Antes otra animación con el mismo nombre se lo quitaba."
+  "﻿La biblioteca de Monolito.",
+  "- La Biblioteca del estilo Monolito vuelve a ser la suya: compartia el nombre de una clase con el mosaico de Â«Â¿Quien juega?Â» y eso le cambiaba el aspecto."
  ],
- "size": 30338022,
- "file": "versiones/HELIX_1.84.3_portable.zip"
+ "size": 30323545,
+ "file": "versiones/HELIX_1.84.4_portable.zip"
 }
