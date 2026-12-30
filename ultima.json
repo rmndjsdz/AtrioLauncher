@@ -1,10 +1,10 @@
 {
- "version": "1.84.1",
+ "version": "1.84.2",
  "date": "2026-12-29",
  "notes": [
-  "Eclipse recupera su eclipse.",
-  "- En la vista Eclipse, la luna vuelve a cruzar de lado hasta tapar el sol al cambiar de juego. Desde la 1.42.1 daba un salto y se iba hacia abajo."
+  "La biblioteca con «Sin instalar».",
+  "- Las carátulas de los juegos sin instalar vuelven a ir en su fila. Antes salían estiradas, unas encima de otras, en el centro de la pantalla."
  ],
- "size": 30315808,
- "file": "versiones/HELIX_1.84.1_portable.zip"
+ "size": 30331954,
+ "file": "versiones/HELIX_1.84.2_portable.zip"
 }
