@@ -1,12 +1,10 @@
 {
- "version": "1.84.0",
+ "version": "1.84.1",
  "date": "2026-12-29",
  "notes": [
-  "El teléfono, con la aplicación cerrada y desde fuera de casa.",
-  "- Avisos en el teléfono cuando un juego está listo en el PC o su descarga falla, aunque la aplicación esté cerrada. Se encienden en el teléfono, en la página del PC.",
-  "- Entrar desde fuera de casa con Tailscale, sin abrir nada en el router. Se prepara en Ajustes, Teléfono, Fuera de casa.",
-  "- Hace falta HELIX para Android 1.2.0: está en la carpeta android del repositorio."
+  "Eclipse recupera su eclipse.",
+  "- En la vista Eclipse, la luna vuelve a cruzar de lado hasta tapar el sol al cambiar de juego. Desde la 1.42.1 daba un salto y se iba hacia abajo."
  ],
- "size": 30311969,
- "file": "versiones/HELIX_1.84.0_portable.zip"
+ "size": 30315808,
+ "file": "versiones/HELIX_1.84.1_portable.zip"
 }
