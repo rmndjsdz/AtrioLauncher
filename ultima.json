@@ -1,12 +1,12 @@
 {
- "version": "1.91.0",
+ "version": "1.92.0",
  "date": "2026-12-31",
  "notes": [
-  "Tema Pulso: inicio de consola y barra lateral",
-  "- Tema nuevo: fondo que se desliza y late, 9 juegos y apps a la vista (hasta 18), tienda y tres noticias de Steam",
-  "- Biblioteca de juegos y apps juntos, con acciones a la izquierda y gestión de grupos",
-  "- Una sola barra con pestañas, dentro y fuera del juego: inicio, multitarea, descargas, volumen, procesos y sistema"
+  "Pulso: colores, juegos aparte y multitarea en la barra",
+  "- Perfiles de color en Ajustes → Apariencia: negro suave (el de base), rojo, verde y azul",
+  "- Juegos y Aplicaciones en apartados separados de la biblioteca",
+  "- La multitarea, lo que está en marcha y el centro de control se abren dentro de la barra"
  ],
- "size": 31800765,
- "file": "versiones/HELIX_1.91.0_portable.zip"
+ "size": 31845683,
+ "file": "versiones/HELIX_1.92.0_portable.zip"
 }
