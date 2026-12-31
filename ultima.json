@@ -1,14 +1,11 @@
 {
- "version": "1.86.0",
+ "version": "1.87.0",
  "date": "2026-12-30",
  "notes": [
-  "Nuevo estilo Waves, con canales, clima y correo.",
-  "- Waves: 36 canales en tres páginas, reloj, botón HELIX, archivos y correo. Fondo claro, oscuro o automático, en Ajustes > Apariencia.",
-  "- Canal Clima: elige tu ciudad en Ajustes > Apariencia. Datos de Open-Meteo.",
-  "- Correo: cuentas de Gmail (con contraseña de aplicación) y Outlook (con ID de cliente de Microsoft).",
-  "- Monolito: corregido el fallo de medidas al cambiar de estilo.",
-  "- Noir en Dúo: la barra de pestañas ya se puede ocultar."
+  "Pluto TV con mando y sonido al iniciar sesión.",
+  "- Pluto TV en Multimedia: Inicio, Películas, Series, TV en vivo, Buscar e Iniciar sesión, con el vídeo a pantalla completa.",
+  "- Sonido al iniciar sesión: elígelo en Ajustes > Sonido y vibración; al terminar empieza la música del menú."
  ],
- "size": 31214247,
- "file": "versiones/HELIX_1.86.0_portable.zip"
+ "size": 31287000,
+ "file": "versiones/HELIX_1.87.0_portable.zip"
 }
