@@ -1,12 +1,14 @@
 {
- "version": "1.96.2",
+ "version": "1.97.0",
  "date": "2026-12-31",
  "notes": [
-  "1.96.2: Prime Video, episodios dentro de la vista de TV",
-  "- Los episodios se leen de la ficha y se muestran en la vista de TV.",
-  "- Elegir una temporada ya no abre la página normal de Prime.",
-  "- Los nombres de temporada ya no se parten en dos líneas."
+  "1.97.0: ajustes antes de la 2.0 y nombre visible",
+  "- Nombre visible a tu gusto (Ajustes, junto al perfil de Steam). No cambia nada en Steam.",
+  "- El resumen de FPS al salir de un juego se puede apagar sin apagar el medidor.",
+  "- Las apps en segundo plano que no suenan se congelan; la música, los vídeos y los pódcast siguen.",
+  "- Prime Video: al cambiar de temporada se queda en la serie mientras carga.",
+  "- Monitor: anota cada app abierta por separado; la temperatura del procesador solo si hay sensor real."
  ],
- "size": 31958909,
- "file": "versiones/HELIX_1.96.2_portable.zip"
+ "size": 31868856,
+ "file": "versiones/HELIX_1.97.0_portable.zip"
 }

@@ -36,7 +36,9 @@ Aquí se publican las versiones de **HELIX**, un lanzador de juegos tipo consola
 - Barra lateral dentro y fuera del juego: multitarea, descargas, volumen y salida de sonido, procesos y sistema.
 - Resolución, hercios, HDR, wifi, cable y Bluetooth.
 - **Programar apagado** de 15 minutos a 5 horas.
-- **Monitor del sistema:** registro de consumo y temperaturas, con apagado automático a las 2 horas y exportación a CSV.
+- **Nombre visible:** el nombre que quieras en HELIX, sin cambiar nada en Steam.
+- En segundo plano, lo que no suena se congela para gastar menos; lo que suena sigue.
+- **Monitor del sistema:** registro de consumo (también por aplicación abierta) y temperaturas, con apagado automático a las 2 horas y exportación a CSV.
 - Explorador de archivos, programas que se abren con HELIX e instaladores básicos para un Windows recién puesto.
 - Puede usarse como inicio de Windows en modo consola, si lo activas.
 
