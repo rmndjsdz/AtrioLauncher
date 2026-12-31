@@ -1,13 +1,13 @@
 {
- "version": "1.94.0",
+ "version": "1.95.0",
  "date": "2026-12-31",
  "notes": [
-  "1.94.0: resolución confirmable en la barra, menos consumo en reposo y monitor del sistema",
-  "- Pulso: al cambiar la resolución desde la barra aparece «¿Se ve bien?»; antes volvía sola a la anterior.",
-  "- Pulso: el fondo animado gasta menos y se detiene tras un minuto sin tocar nada o con otra ventana delante.",
-  "- Monitor del sistema (menú de apagado): registra cada 10 segundos procesador, gráfica, memoria, temperaturas, HELIX y los programas que más consumen; se apaga solo a las 2 horas y se exporta a CSV.",
-  "- Limpieza de código."
+  "1.95.0: volumen propio para Spotify y vídeo, todo sigue sonando en multitarea, música en la Tienda y tema de sonidos",
+  "- Volumen propio de cada aplicación multimedia abierta, junto al volumen general (izquierda y derecha lo mueven, A silencia).",
+  "- Netflix, Prime Video, Disney+, Pluto TV, Plex y las demás aplicaciones multimedia siguen sonando al cambiar a otra cosa.",
+  "- Música propia para la Tienda (Ajustes, Sonido).",
+  "- Tema de sonidos: según el estilo o el mismo en todos."
  ],
- "size": 31836971,
- "file": "versiones/HELIX_1.94.0_portable.zip"
+ "size": 31875440,
+ "file": "versiones/HELIX_1.95.0_portable.zip"
 }

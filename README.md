@@ -24,7 +24,9 @@ Aquí se publican las versiones de **HELIX**, un lanzador de juegos tipo consola
 ### Multimedia y web
 - Plex, Netflix, Prime Video, Disney+, YouTube, Pluto TV y Spotify.
 - Navegador propio con favoritos, historial y descargas.
-- Música de fondo en el menú.
+- Música de fondo en el menú y otra propia para la Tienda.
+- Las aplicaciones multimedia siguen sonando en multitarea, cada una con su propio volumen.
+- Sonidos de la interfaz según el estilo o los mismos en todos.
 
 ### Manejar el PC sin teclado
 - Barra lateral dentro y fuera del juego: multitarea, descargas, volumen y salida de sonido, procesos y sistema.
