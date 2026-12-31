@@ -1,14 +1,14 @@
 {
- "version": "1.97.0",
+ "version": "2.0.0",
  "date": "2026-12-31",
  "notes": [
-  "1.97.0: ajustes antes de la 2.0 y nombre visible",
-  "- Nombre visible a tu gusto (Ajustes, junto al perfil de Steam). No cambia nada en Steam.",
-  "- El resumen de FPS al salir de un juego se puede apagar sin apagar el medidor.",
-  "- Las apps en segundo plano que no suenan se congelan; la música, los vídeos y los pódcast siguen.",
-  "- Prime Video: al cambiar de temporada se queda en la serie mientras carga.",
-  "- Monitor: anota cada app abierta por separado; la temperatura del procesador solo si hay sensor real."
+  "2.0.0: HELIX 2.0",
+  "- Tu biblioteca de Steam, Epic, GOG, Xbox y emuladores, manejada con el mando.",
+  "- Temas completos, con sus propios sonidos, y perfiles de color.",
+  "- Multimedia en vistas de TV, navegador y multitarea.",
+  "- Descargas, partidas en la nube, monitor del sistema y apagado programado.",
+  "- Incluye todo lo de la 1.97.0, sin funciones nuevas."
  ],
- "size": 31868856,
- "file": "versiones/HELIX_1.97.0_portable.zip"
+ "size": 31852320,
+ "file": "versiones/HELIX_2.0.0_portable.zip"
 }
