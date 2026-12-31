@@ -27,6 +27,9 @@ Aquí se publican las versiones de **HELIX**, un lanzador de juegos tipo consola
 - Música de fondo en el menú y otra propia para la Tienda.
 - Las aplicaciones multimedia siguen sonando en multitarea, cada una con su propio volumen.
 - Sonidos de la interfaz según el estilo o los mismos en todos.
+- Música del menú, música de la Tienda y sonido de entrada propios para cada estilo.
+- En Netflix y Prime Video, continuar donde lo dejaste o empezar desde el principio.
+- El navegador integrado sigue reproduciendo vídeos y podcasts al pasar a otra cosa.
 
 ### Manejar el PC sin teclado
 - Barra lateral dentro y fuera del juego: multitarea, descargas, volumen y salida de sonido, procesos y sistema.

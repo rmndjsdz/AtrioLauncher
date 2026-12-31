@@ -1,13 +1,15 @@
 {
- "version": "1.95.0",
+ "version": "1.96.0",
  "date": "2026-12-31",
  "notes": [
-  "1.95.0: volumen propio para Spotify y vídeo, todo sigue sonando en multitarea, música en la Tienda y tema de sonidos",
-  "- Volumen propio de cada aplicación multimedia abierta, junto al volumen general (izquierda y derecha lo mueven, A silencia).",
-  "- Netflix, Prime Video, Disney+, Pluto TV, Plex y las demás aplicaciones multimedia siguen sonando al cambiar a otra cosa.",
-  "- Música propia para la Tienda (Ajustes, Sonido).",
-  "- Tema de sonidos: según el estilo o el mismo en todos."
+  "1.96.0: Netflix, Prime Video y YouTube corregidos, sonidos por estilo y el navegador ya no se pausa",
+  "- Netflix: elegir abre lo que has elegido y la primera sección del inicio sale en horizontal.",
+  "- Prime Video: vuelven a verse los episodios de cada temporada.",
+  "- Botón «Desde el principio» en Netflix y Prime Video cuando hay algo a medias.",
+  "- YouTube: A salta el anuncio en lugar de pausarlo.",
+  "- Música del menú, de la Tienda y sonido de entrada propios para cada estilo (Ajustes, Sonido).",
+  "- El navegador sigue reproduciendo (vídeos, podcasts) al pasar a otra cosa."
  ],
- "size": 31875440,
- "file": "versiones/HELIX_1.95.0_portable.zip"
+ "size": 31968640,
+ "file": "versiones/HELIX_1.96.0_portable.zip"
 }
