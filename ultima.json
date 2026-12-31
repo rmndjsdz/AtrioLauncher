@@ -1,12 +1,12 @@
 {
- "version": "1.92.0",
+ "version": "1.93.0",
  "date": "2026-12-31",
  "notes": [
-  "Pulso: colores, juegos aparte y multitarea en la barra",
-  "- Perfiles de color en Ajustes → Apariencia: negro suave (el de base), rojo, verde y azul",
-  "- Juegos y Aplicaciones en apartados separados de la biblioteca",
-  "- La multitarea, lo que está en marcha y el centro de control se abren dentro de la barra"
+  "Programar apagado del equipo",
+  "- De 15 minutos a 5 horas, con un solo botón: se apaga solo y sin preguntar",
+  "- En el menú de apagado, en la barra de Pulso y en el menú dentro del juego",
+  "- Cuenta atrás a la vista, aviso un minuto antes y cancelación en cualquier momento"
  ],
- "size": 31845683,
- "file": "versiones/HELIX_1.92.0_portable.zip"
+ "size": 31821380,
+ "file": "versiones/HELIX_1.93.0_portable.zip"
 }
