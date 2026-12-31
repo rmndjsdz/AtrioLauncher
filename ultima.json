@@ -1,11 +1,12 @@
 {
- "version": "1.87.0",
+ "version": "1.88.0",
  "date": "2026-12-30",
  "notes": [
-  "Pluto TV con mando y sonido al iniciar sesión.",
-  "- Pluto TV en Multimedia: Inicio, Películas, Series, TV en vivo, Buscar e Iniciar sesión, con el vídeo a pantalla completa.",
-  "- Sonido al iniciar sesión: elígelo en Ajustes > Sonido y vibración; al terminar empieza la música del menú."
+  "Waves: más losetas, a tu orden, y acceso a la ficha.",
+  "- Losetas nuevas: Multimedia, Colecciones y Apariencia.",
+  "- Ajustes > Apariencia > Losetas del menú: cambia el orden y oculta las que no quieras (las de juegos quedan fijas).",
+  "- Al elegir un juego en Waves, botón Ficha junto a Comenzar."
  ],
- "size": 31287000,
- "file": "versiones/HELIX_1.87.0_portable.zip"
+ "size": 31290054,
+ "file": "versiones/HELIX_1.88.0_portable.zip"
 }
