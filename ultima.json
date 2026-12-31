@@ -1,12 +1,13 @@
 {
- "version": "1.93.0",
+ "version": "1.94.0",
  "date": "2026-12-31",
  "notes": [
-  "Programar apagado del equipo",
-  "- De 15 minutos a 5 horas, con un solo botón: se apaga solo y sin preguntar",
-  "- En el menú de apagado, en la barra de Pulso y en el menú dentro del juego",
-  "- Cuenta atrás a la vista, aviso un minuto antes y cancelación en cualquier momento"
+  "1.94.0: resolución confirmable en la barra, menos consumo en reposo y monitor del sistema",
+  "- Pulso: al cambiar la resolución desde la barra aparece «¿Se ve bien?»; antes volvía sola a la anterior.",
+  "- Pulso: el fondo animado gasta menos y se detiene tras un minuto sin tocar nada o con otra ventana delante.",
+  "- Monitor del sistema (menú de apagado): registra cada 10 segundos procesador, gráfica, memoria, temperaturas, HELIX y los programas que más consumen; se apaga solo a las 2 horas y se exporta a CSV.",
+  "- Limpieza de código."
  ],
- "size": 31821380,
- "file": "versiones/HELIX_1.93.0_portable.zip"
+ "size": 31836971,
+ "file": "versiones/HELIX_1.94.0_portable.zip"
 }

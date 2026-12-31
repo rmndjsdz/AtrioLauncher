@@ -2,6 +2,48 @@
 
 Aquí se publican las versiones de **HELIX**, un lanzador de juegos tipo consola para Windows 10 y 11, pensado para usarse entero con mando.
 
+## Qué hace
+
+### Biblioteca y tiendas
+- Reúne los juegos de Steam, Epic, GOG, Xbox / Microsoft Store, emuladores y carpetas de accesos directos, además de tus propias aplicaciones.
+- **Steam:** instalar y desinstalar, logros, amigos y mensajes, perfiles del equipo y aceptación de condiciones.
+- **Epic sin su lanzador,** mediante [Legendary](https://github.com/legendary-gl/legendary): biblioteca, instalación, tiempo de juego, logros y amigos. No es una vía oficial.
+- **GOG sin Galaxy:** cuenta, biblioteca, instalar, desinstalar, requisitos y partidas en la nube.
+- Tienda con ficha, lista de deseos, carrito, juegos parecidos, rebajas y precios en otras tiendas.
+- Colecciones, también automáticas por reglas; historial de actividad, duración y notas de los juegos.
+- Carátulas y datos desde Steam, IGDB y SteamGridDB.
+- Espacio que ocupa cada juego y en qué disco.
+
+### Partidas en la nube
+- Guarda y recupera tus partidas entre equipos con **Dropbox** o con una carpeta que elijas, también las de emuladores y recompilaciones.
+
+### Emuladores y ports
+- Preparación y juego con Dolphin, Eden y RPCS3, con trofeos leídos del emulador.
+- **Port Manager:** reconoce los ports y recompilaciones de tus carpetas y muestra sus versiones publicadas.
+
+### Multimedia y web
+- Plex, Netflix, Prime Video, Disney+, YouTube, Pluto TV y Spotify.
+- Navegador propio con favoritos, historial y descargas.
+- Música de fondo en el menú.
+
+### Manejar el PC sin teclado
+- Barra lateral dentro y fuera del juego: multitarea, descargas, volumen y salida de sonido, procesos y sistema.
+- Resolución, hercios, HDR, wifi, cable y Bluetooth.
+- **Programar apagado** de 15 minutos a 5 horas.
+- **Monitor del sistema:** registro de consumo y temperaturas, con apagado automático a las 2 horas y exportación a CSV.
+- Explorador de archivos, programas que se abren con HELIX e instaladores básicos para un Windows recién puesto.
+- Puede usarse como inicio de Windows en modo consola, si lo activas.
+
+### Jugando
+- Menú sobre el juego, capturas de pantalla, medidor de rendimiento y grabación de la sesión para analizarla.
+- Con gráficas NVIDIA: ritmo de fotogramas y Smooth Motion, sin tocar el juego.
+
+### Aspecto
+- Varios temas, entre ellos Pulso (con colores negro, rojo, verde y azul), Waves (con clima y correo), Helix, OLED, Noir, Cosmos, Duo, Vida, Metro, Vitral y Panal.
+
+### Teléfono
+- Aplicación Android para ver la biblioteca, instalar, abrir y jugar en el teléfono, también desde fuera de casa (ver más abajo).
+
 ## Instalar
 
 1. Descarga el zip que hay en la carpeta [versiones](https://github.com/rmndjsdz/AtrioLauncher/tree/main/versiones).
