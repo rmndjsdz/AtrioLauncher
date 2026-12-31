@@ -1,12 +1,12 @@
 {
- "version": "1.96.1",
+ "version": "1.96.2",
  "date": "2026-12-31",
  "notes": [
-  "1.96.1: Netflix con lista de episodios por temporada",
-  "- Netflix: botón «Episodios» con las temporadas (por año cuando Netflix las ordena así); A reproduce, X desde el principio.",
-  "- Netflix: «Mi lista» ya no te deja en el inicio sin avisar; si Netflix no abre su página, va a la fila «Mi lista» o te muestra la página.",
-  "- Si Netflix no abre su ficha, queda su página a la vista en lugar de volver al inicio."
+  "1.96.2: Prime Video, episodios dentro de la vista de TV",
+  "- Los episodios se leen de la ficha y se muestran en la vista de TV.",
+  "- Elegir una temporada ya no abre la página normal de Prime.",
+  "- Los nombres de temporada ya no se parten en dos líneas."
  ],
- "size": 31933852,
- "file": "versiones/HELIX_1.96.1_portable.zip"
+ "size": 31958909,
+ "file": "versiones/HELIX_1.96.2_portable.zip"
 }

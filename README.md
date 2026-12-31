@@ -29,7 +29,7 @@ Aquí se publican las versiones de **HELIX**, un lanzador de juegos tipo consola
 - Sonidos de la interfaz según el estilo o los mismos en todos.
 - Música del menú, música de la Tienda y sonido de entrada propios para cada estilo.
 - En Netflix y Prime Video, continuar donde lo dejaste o empezar desde el principio.
-- Episodios de Netflix por temporada, manejados con el mando.
+- Episodios de Netflix y Prime Video por temporada, manejados con el mando.
 - El navegador integrado sigue reproduciendo vídeos y podcasts al pasar a otra cosa.
 
 ### Manejar el PC sin teclado
