@@ -1,15 +1,12 @@
 {
- "version": "1.96.0",
+ "version": "1.96.1",
  "date": "2026-12-31",
  "notes": [
-  "1.96.0: Netflix, Prime Video y YouTube corregidos, sonidos por estilo y el navegador ya no se pausa",
-  "- Netflix: elegir abre lo que has elegido y la primera sección del inicio sale en horizontal.",
-  "- Prime Video: vuelven a verse los episodios de cada temporada.",
-  "- Botón «Desde el principio» en Netflix y Prime Video cuando hay algo a medias.",
-  "- YouTube: A salta el anuncio en lugar de pausarlo.",
-  "- Música del menú, de la Tienda y sonido de entrada propios para cada estilo (Ajustes, Sonido).",
-  "- El navegador sigue reproduciendo (vídeos, podcasts) al pasar a otra cosa."
+  "1.96.1: Netflix con lista de episodios por temporada",
+  "- Netflix: botón «Episodios» con las temporadas (por año cuando Netflix las ordena así); A reproduce, X desde el principio.",
+  "- Netflix: «Mi lista» ya no te deja en el inicio sin avisar; si Netflix no abre su página, va a la fila «Mi lista» o te muestra la página.",
+  "- Si Netflix no abre su ficha, queda su página a la vista en lugar de volver al inicio."
  ],
- "size": 31968640,
- "file": "versiones/HELIX_1.96.0_portable.zip"
+ "size": 31933852,
+ "file": "versiones/HELIX_1.96.1_portable.zip"
 }
