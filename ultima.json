@@ -1,12 +1,12 @@
 {
- "version": "1.90.0",
+ "version": "1.90.1",
  "date": "2026-12-30",
  "notes": [
-  "Ports: HELIX reconoce los ports de tus carpetas y sigue sus versiones",
-  "- Biblioteca → Ports: elige la carpeta con una subcarpeta por juego. Solo lee",
-  "- Proyecto, autores, versión instalada y publicada, estado, notas y enlaces",
-  "- Cada dato marcado como confirmado, estimado o desconocido; puedes corregirlo"
+  "Ports: reconoce tus recompilaciones y deja mejor registro",
+  "- Proyectos nuevos en el catálogo: PS4, PS5, Switch, Switch 2 y más",
+  "- Si hay varios proyectos de un juego, te los ofrece en vez de elegir al azar",
+  "- El registro anota qué hay en cada carpeta y por qué se reconoce o no"
  ],
- "size": 31754452,
- "file": "versiones/HELIX_1.90.0_portable.zip"
+ "size": 31753748,
+ "file": "versiones/HELIX_1.90.1_portable.zip"
 }
