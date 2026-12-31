@@ -1,15 +1,14 @@
 {
- "version": "1.85.0",
+ "version": "1.86.0",
  "date": "2026-12-30",
  "notes": [
-  "Música en el menú, barra a tu gusto y Telón con portadas verticales.",
-  "- Estela: la carátula viaja a la ficha sin parpadeo ni rótulos pisados, y al volver hace el camino inverso.",
-  "- Telón: en Ajustes > Apariencia puedes elegir carátulas cuadradas o verticales.",
-  "- Música de fondo en el menú (archivo o carpeta, con su volumen), en Ajustes > Sonido y vibración. Calla al jugar, con otra ventana delante o si otro programa suena.",
-  "- Noir en Dúo, Panal, Vitral, Clic y Monolito: el color es solo del juego elegido.",
-  "- Barra de arriba visible, oculta u oculta sola, en Ajustes > Apariencia. Dúo, Metro y Vida conservan la suya.",
-  "- Monolito: sus medidas ya no dependen del estilo puesto."
+  "Nuevo estilo Waves, con canales, clima y correo.",
+  "- Waves: 36 canales en tres páginas, reloj, botón HELIX, archivos y correo. Fondo claro, oscuro o automático, en Ajustes > Apariencia.",
+  "- Canal Clima: elige tu ciudad en Ajustes > Apariencia. Datos de Open-Meteo.",
+  "- Correo: cuentas de Gmail (con contraseña de aplicación) y Outlook (con ID de cliente de Microsoft).",
+  "- Monolito: corregido el fallo de medidas al cambiar de estilo.",
+  "- Noir en Dúo: la barra de pestañas ya se puede ocultar."
  ],
- "size": 30741565,
- "file": "versiones/HELIX_1.85.0_portable.zip"
+ "size": 31214247,
+ "file": "versiones/HELIX_1.86.0_portable.zip"
 }
