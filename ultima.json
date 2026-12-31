@@ -1,12 +1,12 @@
 {
- "version": "1.90.1",
+ "version": "1.90.2",
  "date": "2026-12-30",
  "notes": [
-  "Ports: reconoce tus recompilaciones y deja mejor registro",
-  "- Proyectos nuevos en el catálogo: PS4, PS5, Switch, Switch 2 y más",
-  "- Si hay varios proyectos de un juego, te los ofrece en vez de elegir al azar",
-  "- El registro anota qué hay en cada carpeta y por qué se reconoce o no"
+  "Ports: carátulas y menos confusiones",
+  "- Carátulas de SteamGridDB para los juegos de Ports",
+  "- Shadow of the Colossus, Ratchet & Clank y The Order 1886 ya no toman el proyecto de otro juego",
+  "- Demon's Souls aparece aunque añadas la carpeta del propio juego"
  ],
- "size": 31753748,
- "file": "versiones/HELIX_1.90.1_portable.zip"
+ "size": 31791237,
+ "file": "versiones/HELIX_1.90.2_portable.zip"
 }
