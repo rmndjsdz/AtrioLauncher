@@ -1,13 +1,10 @@
 {
- "version": "1.89.0",
+ "version": "1.89.1",
  "date": "2026-12-30",
  "notes": [
-  "GOG sin Galaxy: instalar, desinstalar y partidas en la nube",
-  "- Ajustes > Conexiones > GOG: entra con tu cuenta y tu biblioteca aparece en HELIX",
-  "- Instalar desde HELIX, con sus requisitos (Windows puede pedir permiso)",
-  "- Desinstalar desde la ficha del juego",
-  "- Partidas: se bajan antes de jugar y se suben al cerrar; si hay conflicto, pregunta"
+  "GOG: corregido el fallo al instalar los requisitos",
+  "- \"GOG no tiene ese elemento\" al terminar la descarga (Cuphead)"
  ],
- "size": 31542655,
- "file": "versiones/HELIX_1.89.0_portable.zip"
+ "size": 31508024,
+ "file": "versiones/HELIX_1.89.1_portable.zip"
 }
