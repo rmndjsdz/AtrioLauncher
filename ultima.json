@@ -1,10 +1,12 @@
 {
- "version": "1.89.1",
+ "version": "1.90.0",
  "date": "2026-12-30",
  "notes": [
-  "GOG: corregido el fallo al instalar los requisitos",
-  "- \"GOG no tiene ese elemento\" al terminar la descarga (Cuphead)"
+  "Ports: HELIX reconoce los ports de tus carpetas y sigue sus versiones",
+  "- Biblioteca → Ports: elige la carpeta con una subcarpeta por juego. Solo lee",
+  "- Proyecto, autores, versión instalada y publicada, estado, notas y enlaces",
+  "- Cada dato marcado como confirmado, estimado o desconocido; puedes corregirlo"
  ],
- "size": 31508024,
- "file": "versiones/HELIX_1.89.1_portable.zip"
+ "size": 31754452,
+ "file": "versiones/HELIX_1.90.0_portable.zip"
 }
