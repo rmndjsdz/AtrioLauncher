@@ -1,14 +1,12 @@
 {
- "version": "2.0.0",
- "date": "2026-12-31",
+ "version": "2.1.0",
+ "date": "2027-01-01",
  "notes": [
-  "2.0.0: HELIX 2.0",
-  "- Tu biblioteca de Steam, Epic, GOG, Xbox y emuladores, manejada con el mando.",
-  "- Temas completos, con sus propios sonidos, y perfiles de color.",
-  "- Multimedia en vistas de TV, navegador y multitarea.",
-  "- Descargas, partidas en la nube, monitor del sistema y apagado programado.",
-  "- Incluye todo lo de la 1.97.0, sin funciones nuevas."
+  "2.1.0: Ubisoft Connect en tu biblioteca",
+  "- Tus juegos de Ubisoft aparecen aunque no estén instalados.",
+  "- Instalar abre la instalación del juego en Ubisoft Connect.",
+  "- La lectura es local y de solo lectura."
  ],
- "size": 31852320,
- "file": "versiones/HELIX_2.0.0_portable.zip"
+ "size": 31980553,
+ "file": "versiones/HELIX_2.1.0_portable.zip"
 }
