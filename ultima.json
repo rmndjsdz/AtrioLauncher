@@ -1,10 +1,10 @@
 {
- "version": "2.1.13",
+ "version": "2.1.14",
  "date": "2027-01-01",
  "notes": [
-  "2.1.13: La descarga de Ubisoft ya se engancha",
-  "- HELIX reconoce la descarga a la primera y la sigue en Descargas aunque alguna lectura llegue incompleta."
+  "2.1.14: Descargas de Ubisoft con el mismo diseño que Steam",
+  "- Portada, fondo, barra, porcentaje, velocidad con su gráfica y tiempo restante."
  ],
- "size": 32166630,
- "file": "versiones/HELIX_2.1.13_portable.zip"
+ "size": 32157059,
+ "file": "versiones/HELIX_2.1.14_portable.zip"
 }
