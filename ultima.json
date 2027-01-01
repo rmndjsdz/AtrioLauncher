@@ -1,10 +1,10 @@
 {
- "version": "2.1.10",
+ "version": "2.1.11",
  "date": "2027-01-01",
  "notes": [
-  "2.1.10: Desinstalar de Ubisoft sin ver Connect",
-  "- Se confirma en HELIX y la ventana de Ubisoft no se muestra."
+  "2.1.11: La descarga de Ubisoft se reconoce mejor",
+  "- Reconoce la descarga aunque el texto se lea a medias y espera más en juegos grandes."
  ],
- "size": 32108362,
- "file": "versiones/HELIX_2.1.10_portable.zip"
+ "size": 32091269,
+ "file": "versiones/HELIX_2.1.11_portable.zip"
 }
