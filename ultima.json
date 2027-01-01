@@ -1,11 +1,10 @@
 {
- "version": "2.1.5",
+ "version": "2.1.6",
  "date": "2027-01-01",
  "notes": [
-  "2.1.5: La descarga de Ubisoft en Descargas",
-  "- Puedes cerrar la pantalla de instalación: la descarga sigue y se ve en Descargas con porcentaje, velocidad y tiempo restante.",
-  "- Desde ahí puedes abrir Ubisoft Connect para pausar o cancelar."
+  "2.1.6: Instalar en Ubisoft vuelve a funcionar",
+  "- Corregido el error de base de datos que impedía abrir la instalación en 2.1.5."
  ],
- "size": 32118274,
- "file": "versiones/HELIX_2.1.5_portable.zip"
+ "size": 32125122,
+ "file": "versiones/HELIX_2.1.6_portable.zip"
 }
