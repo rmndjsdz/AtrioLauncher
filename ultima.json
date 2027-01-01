@@ -1,10 +1,10 @@
 {
- "version": "2.1.12",
+ "version": "2.1.13",
  "date": "2027-01-01",
  "notes": [
-  "2.1.12: Instalación de Ubisoft sin quedarse pegada",
-  "- Refresca la ventana apartada y permite ver Ubisoft Connect mientras prepara la descarga."
+  "2.1.13: La descarga de Ubisoft ya se engancha",
+  "- HELIX reconoce la descarga a la primera y la sigue en Descargas aunque alguna lectura llegue incompleta."
  ],
- "size": 32080745,
- "file": "versiones/HELIX_2.1.12_portable.zip"
+ "size": 32166630,
+ "file": "versiones/HELIX_2.1.13_portable.zip"
 }
