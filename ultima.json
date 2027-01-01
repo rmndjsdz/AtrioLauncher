@@ -1,11 +1,11 @@
 {
- "version": "2.1.7",
+ "version": "2.1.8",
  "date": "2027-01-01",
  "notes": [
-  "2.1.7: Ubisoft, instalar sin esperar al contrato",
-  "- «Aceptar contrato e instalar» acepta al momento, sin leer la pantalla del contrato. «Leer antes el contrato» sigue disponible.",
-  "- Corregido un atasco al avanzar y reintento si Connect no responde."
+  "2.1.8: Ubisoft, estado Instalando y reanudar",
+  "- Mientras se instala, la ficha y las listas dicen «Instalando» y no se puede lanzar otra vez.",
+  "- Si apagas el equipo o reinicias HELIX, la descarga queda como «a medias» y se puede reanudar."
  ],
- "size": 32106188,
- "file": "versiones/HELIX_2.1.7_portable.zip"
+ "size": 32148576,
+ "file": "versiones/HELIX_2.1.8_portable.zip"
 }
