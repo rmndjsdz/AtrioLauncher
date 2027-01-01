@@ -1,10 +1,11 @@
 {
- "version": "2.1.6",
+ "version": "2.1.7",
  "date": "2027-01-01",
  "notes": [
-  "2.1.6: Instalar en Ubisoft vuelve a funcionar",
-  "- Corregido el error de base de datos que impedía abrir la instalación en 2.1.5."
+  "2.1.7: Ubisoft, instalar sin esperar al contrato",
+  "- «Aceptar contrato e instalar» acepta al momento, sin leer la pantalla del contrato. «Leer antes el contrato» sigue disponible.",
+  "- Corregido un atasco al avanzar y reintento si Connect no responde."
  ],
- "size": 32125122,
- "file": "versiones/HELIX_2.1.6_portable.zip"
+ "size": 32106188,
+ "file": "versiones/HELIX_2.1.7_portable.zip"
 }
