@@ -9,7 +9,7 @@ Aquí se publican las versiones de **HELIX**, un lanzador de juegos tipo consola
 - **Steam:** instalar y desinstalar, logros, amigos y mensajes, perfiles del equipo y aceptación de condiciones.
 - **Epic sin su lanzador,** mediante [Legendary](https://github.com/legendary-gl/legendary): biblioteca, instalación, tiempo de juego, logros y amigos. No es una vía oficial.
 - **GOG sin Galaxy:** cuenta, biblioteca, instalar, desinstalar, requisitos y partidas en la nube.
-- **Ubisoft Connect:** tus juegos aparecen aunque no estén instalados; Instalar abre la instalación en Ubisoft Connect. La biblioteca se lee en tu PC, sin modificar nada.
+- **Ubisoft Connect:** tus juegos aparecen aunque no estén instalados; Instalar y Desinstalar se piden desde HELIX y se confirman en Ubisoft Connect. La biblioteca se lee en tu PC, sin modificar nada.
 - Tienda con ficha, lista de deseos, carrito, juegos parecidos, rebajas y precios en otras tiendas.
 - Colecciones, también automáticas por reglas; historial de actividad, duración y notas de los juegos.
 - Carátulas y datos desde Steam, IGDB y SteamGridDB.
