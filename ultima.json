@@ -1,12 +1,12 @@
 {
- "version": "2.1.3",
+ "version": "2.1.4",
  "date": "2027-01-01",
  "notes": [
-  "2.1.3: Instalar en Ubisoft reconoce los botones con mando",
-  "- Con un mando conectado, Connect pinta el icono del botón delante del texto y HELIX no reconocía la pantalla. Corregido.",
-  "- El registro anota cada pantalla de la instalación; si una no se reconoce, guarda la captura junto al registro.",
-  "- Si Connect cambia de pantalla sin que lo elijas en HELIX, se avisa y se detiene."
+  "2.1.4: Contrato de Ubisoft completo y elegir carpeta",
+  "- El contrato se lee uniendo las imágenes mientras baja; puede tardar uno o dos minutos.",
+  "- Nuevo «Cambiar carpeta» antes de instalar.",
+  "- Si algo falla, queda anotado en el registro."
  ],
- "size": 32077652,
- "file": "versiones/HELIX_2.1.3_portable.zip"
+ "size": 32094459,
+ "file": "versiones/HELIX_2.1.4_portable.zip"
 }
