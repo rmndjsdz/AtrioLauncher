@@ -1,11 +1,10 @@
 {
- "version": "2.1.8",
+ "version": "2.1.9",
  "date": "2027-01-01",
  "notes": [
-  "2.1.8: Ubisoft, estado Instalando y reanudar",
-  "- Mientras se instala, la ficha y las listas dicen «Instalando» y no se puede lanzar otra vez.",
-  "- Si apagas el equipo o reinicias HELIX, la descarga queda como «a medias» y se puede reanudar."
+  "2.1.9: Idiomas con acentos al instalar en Ubisoft",
+  "- La lista vuelve a incluir Español, Français y Português."
  ],
- "size": 32148576,
- "file": "versiones/HELIX_2.1.8_portable.zip"
+ "size": 32115687,
+ "file": "versiones/HELIX_2.1.9_portable.zip"
 }
