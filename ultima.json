@@ -1,11 +1,12 @@
 {
- "version": "2.1.1",
+ "version": "2.1.2",
  "date": "2027-01-01",
  "notes": [
-  "2.1.1: Desinstalar juegos de Ubisoft",
-  "- La ficha de un juego de Ubisoft instalado ofrece Desinstalar; se confirma en Ubisoft Connect.",
-  "- Al terminar de instalar o desinstalar, la biblioteca se actualiza sola."
+  "2.1.2: Instalar juegos de Ubisoft sin ver sus ventanas",
+  "- Instalar abre pantallas de HELIX: idioma, carpeta, contrato completo (Aceptar o Cancelar) y progreso.",
+  "- La ventana de Ubisoft Connect queda fuera de la pantalla mientras HELIX la maneja.",
+  "- Si algo no se puede leer, HELIX lo dice y no acepta ni pulsa nada a ciegas."
  ],
- "size": 31985457,
- "file": "versiones/HELIX_2.1.1_portable.zip"
+ "size": 32104894,
+ "file": "versiones/HELIX_2.1.2_portable.zip"
 }
