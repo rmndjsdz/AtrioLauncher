@@ -1,12 +1,12 @@
 {
- "version": "2.1.2",
+ "version": "2.1.3",
  "date": "2027-01-01",
  "notes": [
-  "2.1.2: Instalar juegos de Ubisoft sin ver sus ventanas",
-  "- Instalar abre pantallas de HELIX: idioma, carpeta, contrato completo (Aceptar o Cancelar) y progreso.",
-  "- La ventana de Ubisoft Connect queda fuera de la pantalla mientras HELIX la maneja.",
-  "- Si algo no se puede leer, HELIX lo dice y no acepta ni pulsa nada a ciegas."
+  "2.1.3: Instalar en Ubisoft reconoce los botones con mando",
+  "- Con un mando conectado, Connect pinta el icono del botón delante del texto y HELIX no reconocía la pantalla. Corregido.",
+  "- El registro anota cada pantalla de la instalación; si una no se reconoce, guarda la captura junto al registro.",
+  "- Si Connect cambia de pantalla sin que lo elijas en HELIX, se avisa y se detiene."
  ],
- "size": 32104894,
- "file": "versiones/HELIX_2.1.2_portable.zip"
+ "size": 32077652,
+ "file": "versiones/HELIX_2.1.3_portable.zip"
 }
