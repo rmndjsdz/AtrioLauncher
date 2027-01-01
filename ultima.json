@@ -1,10 +1,11 @@
 {
- "version": "2.1.14",
+ "version": "2.1.15",
  "date": "2027-01-01",
  "notes": [
-  "2.1.14: Descargas de Ubisoft con el mismo diseño que Steam",
-  "- Portada, fondo, barra, porcentaje, velocidad con su gráfica y tiempo restante."
+  "2.1.15: reanudar una descarga de Ubisoft avisa si no puede seguirla",
+  "- Si Ubisoft Connect no abre la ventana de la descarga, HELIX lo dice a los 15 segundos en vez de quedarse esperando.",
+  "- Anota en el registro qué ventanas tenía Connect, para poder resolverlo."
  ],
- "size": 32157059,
- "file": "versiones/HELIX_2.1.14_portable.zip"
+ "size": 32111244,
+ "file": "versiones/HELIX_2.1.15_portable.zip"
 }
