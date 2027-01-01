@@ -1,12 +1,11 @@
 {
- "version": "2.1.0",
+ "version": "2.1.1",
  "date": "2027-01-01",
  "notes": [
-  "2.1.0: Ubisoft Connect en tu biblioteca",
-  "- Tus juegos de Ubisoft aparecen aunque no estén instalados.",
-  "- Instalar abre la instalación del juego en Ubisoft Connect.",
-  "- La lectura es local y de solo lectura."
+  "2.1.1: Desinstalar juegos de Ubisoft",
+  "- La ficha de un juego de Ubisoft instalado ofrece Desinstalar; se confirma en Ubisoft Connect.",
+  "- Al terminar de instalar o desinstalar, la biblioteca se actualiza sola."
  ],
- "size": 31980553,
- "file": "versiones/HELIX_2.1.0_portable.zip"
+ "size": 31985457,
+ "file": "versiones/HELIX_2.1.1_portable.zip"
 }
