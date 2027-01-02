@@ -1,11 +1,13 @@
 {
- "version": "2.1.15",
+ "version": "2.1.16",
  "date": "2027-01-01",
  "notes": [
-  "2.1.15: reanudar una descarga de Ubisoft avisa si no puede seguirla",
-  "- Si Ubisoft Connect no abre la ventana de la descarga, HELIX lo dice a los 15 segundos en vez de quedarse esperando.",
-  "- Anota en el registro qué ventanas tenía Connect, para poder resolverlo."
+  "2.1.16: el estilo Pulso tiene su propia entrada",
+  "- Pantalla «¿Quién juega hoy?» con perfiles redondos y un latido en el elegido.",
+  "- Fondo de cintas en movimiento con el color que tengas elegido en el estilo.",
+  "- Suspender, Reiniciar y Apagar siguen al pie.",
+  "- Ubisoft: al pulsar Reanudar, si la descarga ya terminó, el juego pasa a «Jugar»."
  ],
- "size": 32111244,
- "file": "versiones/HELIX_2.1.15_portable.zip"
+ "size": 32188342,
+ "file": "versiones/HELIX_2.1.16_portable.zip"
 }

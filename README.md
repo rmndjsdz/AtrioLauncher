@@ -49,6 +49,7 @@ Aquí se publican las versiones de **HELIX**, un lanzador de juegos tipo consola
 
 ### Aspecto
 - Varios temas, entre ellos Pulso (con colores negro, rojo, verde y azul), Waves (con clima y correo), Helix, OLED, Noir, Cosmos, Duo, Vida, Metro, Vitral y Panal.
+- Pulso tiene su propia pantalla «¿Quién juega?», con fondo animado en el color elegido y suspender, reiniciar y apagar.
 
 ### Teléfono
 - Aplicación Android para ver la biblioteca, instalar, abrir y jugar en el teléfono, también desde fuera de casa (ver más abajo).
