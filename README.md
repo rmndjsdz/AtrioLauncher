@@ -48,6 +48,7 @@ Aquí se publican las versiones de **HELIX**, un lanzador de juegos tipo consola
 - Con gráficas NVIDIA: ritmo de fotogramas y Smooth Motion, sin tocar el juego.
 
 ### Aspecto
+- **Atmospheric Glass** (en pruebas): cristal esmerilado sobre partículas, en azul, carmesí, verde o negro. Inicio con panel de datos, vista de juego con actividad, información, capturas y detalles, biblioteca con colecciones y centro de control sobre el juego (multitarea, sesión, música y volumen).
 - Varios temas, entre ellos Pulso (con colores negro, rojo, verde y azul), Waves (con clima y correo), Helix, OLED, Noir, Cosmos, Duo, Vida, Metro, Vitral y Panal.
 - Pulso tiene su propia pantalla «¿Quién juega?», con fondo animado en el color elegido y suspender, reiniciar y apagar.
 
