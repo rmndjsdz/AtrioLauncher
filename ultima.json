@@ -1,13 +1,12 @@
 {
- "version": "2.2.1",
+ "version": "2.3.0",
  "date": "2027-01-01",
  "notes": [
-  "2.2.1: arreglos de Atmospheric Glass",
-  "- Las partículas se mueven y se notan.",
-  "- Ya no aparece la franja negra al avanzar hacia la derecha.",
-  "- Textos de las tarjetas del juego dentro de su marco.",
-  "- Multimedia muestra solo tus apps, sin el panel."
+  "2.3.0: tu propio fondo en cada estilo",
+  "- Imagen (PNG, JPG, WebP) o video MP4 para cada estilo, en Ajustes, Apariencia, Fondo.",
+  "- Atmospheric Glass usa el arte cuadrado de tus juegos.",
+  "- Icono de Ajustes redibujado."
  ],
- "size": 32132681,
- "file": "versiones/HELIX_2.2.1_portable.zip"
+ "size": 32164887,
+ "file": "versiones/HELIX_2.3.0_portable.zip"
 }
