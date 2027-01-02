@@ -1,11 +1,10 @@
 {
- "version": "2.3.1",
+ "version": "2.3.2",
  "date": "2027-01-01",
  "notes": [
-  "2.3.1: vistas Pulso y Atmospheric con otros estilos",
-  "- El bloque Tienda de la vista Pulso vuelve a tener fondo.",
-  "- La vista Atmospheric Glass recupera sus tarjetas y el color de Noticias."
+  "2.3.2: arreglo de un cierre en Atmospheric Glass",
+  "- El inicio ya no falla si el juego abierto sale un momento de la cinta, por ejemplo al volver de una app."
  ],
- "size": 32194140,
- "file": "versiones/HELIX_2.3.1_portable.zip"
+ "size": 32166939,
+ "file": "versiones/HELIX_2.3.2_portable.zip"
 }
