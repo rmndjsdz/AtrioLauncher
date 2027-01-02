@@ -1,12 +1,11 @@
 {
- "version": "2.3.0",
+ "version": "2.3.1",
  "date": "2027-01-01",
  "notes": [
-  "2.3.0: tu propio fondo en cada estilo",
-  "- Imagen (PNG, JPG, WebP) o video MP4 para cada estilo, en Ajustes, Apariencia, Fondo.",
-  "- Atmospheric Glass usa el arte cuadrado de tus juegos.",
-  "- Icono de Ajustes redibujado."
+  "2.3.1: vistas Pulso y Atmospheric con otros estilos",
+  "- El bloque Tienda de la vista Pulso vuelve a tener fondo.",
+  "- La vista Atmospheric Glass recupera sus tarjetas y el color de Noticias."
  ],
- "size": 32164887,
- "file": "versiones/HELIX_2.3.0_portable.zip"
+ "size": 32194140,
+ "file": "versiones/HELIX_2.3.1_portable.zip"
 }
