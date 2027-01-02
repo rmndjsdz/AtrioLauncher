@@ -1,12 +1,13 @@
 {
- "version": "2.2.0",
+ "version": "2.2.1",
  "date": "2027-01-01",
  "notes": [
-  "2.2.0: nuevo estilo Atmospheric Glass",
-  "- Cristal esmerilado sobre partículas, en azul, carmesí, verde o negro.",
-  "- Entrada, inicio con panel de tus datos, vista de juego con cuatro tarjetas, biblioteca con Colecciones y Ajustes en lista.",
-  "- Centro de control encima del juego: multitarea, sesión, música y volumen."
+  "2.2.1: arreglos de Atmospheric Glass",
+  "- Las partículas se mueven y se notan.",
+  "- Ya no aparece la franja negra al avanzar hacia la derecha.",
+  "- Textos de las tarjetas del juego dentro de su marco.",
+  "- Multimedia muestra solo tus apps, sin el panel."
  ],
- "size": 32099290,
- "file": "versiones/HELIX_2.2.0_portable.zip"
+ "size": 32132681,
+ "file": "versiones/HELIX_2.2.1_portable.zip"
 }
