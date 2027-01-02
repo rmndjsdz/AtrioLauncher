@@ -1,11 +1,12 @@
 {
- "version": "2.1.17",
+ "version": "2.2.0",
  "date": "2027-01-01",
  "notes": [
-  "2.1.17: un juego de Ubisoft ya instalado sale como «Jugar»",
-  "- Manda Windows: si lo da por instalado, HELIX olvida la descarga pendiente solo, sin pulsar Reanudar.",
-  "- Quitada la comprobación por escrituras en la carpeta, que fallaba."
+  "2.2.0: nuevo estilo Atmospheric Glass",
+  "- Cristal esmerilado sobre partículas, en azul, carmesí, verde o negro.",
+  "- Entrada, inicio con panel de tus datos, vista de juego con cuatro tarjetas, biblioteca con Colecciones y Ajustes en lista.",
+  "- Centro de control encima del juego: multitarea, sesión, música y volumen."
  ],
- "size": 32116575,
- "file": "versiones/HELIX_2.1.17_portable.zip"
+ "size": 32099290,
+ "file": "versiones/HELIX_2.2.0_portable.zip"
 }
