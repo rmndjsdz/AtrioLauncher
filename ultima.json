@@ -1,13 +1,11 @@
 {
- "version": "2.1.16",
+ "version": "2.1.17",
  "date": "2027-01-01",
  "notes": [
-  "2.1.16: el estilo Pulso tiene su propia entrada",
-  "- Pantalla «¿Quién juega hoy?» con perfiles redondos y un latido en el elegido.",
-  "- Fondo de cintas en movimiento con el color que tengas elegido en el estilo.",
-  "- Suspender, Reiniciar y Apagar siguen al pie.",
-  "- Ubisoft: al pulsar Reanudar, si la descarga ya terminó, el juego pasa a «Jugar»."
+  "2.1.17: un juego de Ubisoft ya instalado sale como «Jugar»",
+  "- Manda Windows: si lo da por instalado, HELIX olvida la descarga pendiente solo, sin pulsar Reanudar.",
+  "- Quitada la comprobación por escrituras en la carpeta, que fallaba."
  ],
- "size": 32188342,
- "file": "versiones/HELIX_2.1.16_portable.zip"
+ "size": 32116575,
+ "file": "versiones/HELIX_2.1.17_portable.zip"
 }
